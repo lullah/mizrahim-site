@@ -72,6 +72,12 @@
     .role{font-size:12px;color:var(--ochre);font-style:italic;font-weight:bold;margin-bottom:14px}
     .author p{font-size:14px;color:#57534d;margin:0 0 10px}
     .country-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    /* Appel à témoins : grille compacte, lisible et contrastée */
+    .witness-countries{gap:10px;margin-top:8px}
+    .witness-countries .country{min-height:68px;padding:17px 18px;align-items:center;background:var(--navy2);border:1px solid rgba(227,205,169,.16);transition:background .2s,border-color .2s}
+    .witness-countries .country:before{display:none}
+    .witness-countries .country span{font:21px var(--serif);letter-spacing:.01em}
+    .witness-countries .country:hover{background:#263957;border-color:rgba(227,205,169,.48)}
     .country{background:var(--navy);color:white;padding:24px 18px;min-height:105px;display:flex;align-items:end;position:relative;overflow:hidden}
     .country:before{content:"";position:absolute;left:0;top:0;width:34px;height:2px;background:var(--ochre)}
     .country span{font:23px var(--serif);position:relative}
@@ -132,6 +138,7 @@
       .author{grid-template-columns:1fr}.author-photo{width:100%;max-height:250px;aspect-ratio:16/9}
       .stats{gap:20px 10px}
       .country{min-height:85px;padding:18px 14px}.country span{font-size:20px}
+      .witness-countries{gap:9px}.witness-countries .country{min-height:60px;padding:14px 15px}.witness-countries .country span{font-size:19px}
       .video-caption{display:block}.video-caption span{display:block;margin-top:5px}
       .footer-inner{display:block}.footer-links{margin-top:20px}
       .support-box{padding:24px}
@@ -235,8 +242,8 @@
 <div class="wrap">
 <div class="section-head">
 <div class="kicker" data-en="Call for testimonies" data-fr="Appel à témoignages">Appel à témoignages</div>
-<h2 data-en="We are looking for witnesses" data-fr="Nous recherchons des témoins">Nous recherchons des témoins</h2>
-<p class="lead" data-en="Do you, or someone you know, know a Jewish person born in one of these countries who experienced exile? Help us get in touch with them." data-fr="Vous-même ou quelqu’un de votre entourage connaissez une personne juive, née dans l’un de ces pays, qui a vécu l’exil ? Aidez-nous à entrer en contact avec elle.">Vous-même ou quelqu’un de votre entourage connaissez une personne juive, née dans l’un de ces pays, qui a vécu l’exil ? Aidez-nous à entrer en contact avec elle.</p>
+<h2 data-en="Do you know a witness?" data-fr="Vous connaissez un témoin ?">Vous connaissez un témoin ?</h2>
+<p class="lead" data-en="Do you know a Jewish person born in one of these countries who experienced exile — or someone who does? Help us get in touch with them." data-fr="Vous-même ou quelqu’un de votre entourage connaissez une personne juive née dans l’un de ces pays et ayant vécu l’exil ? Aidez-nous à retrouver son histoire et à recueillir son témoignage.">Vous-même ou quelqu’un de votre entourage connaissez une personne juive née dans l’un de ces pays et ayant vécu l’exil ? Aidez-nous à retrouver son histoire et à recueillir son témoignage.</p>
 </div>
 <div class="country-grid witness-countries">
 <div class="country"><span data-en="Morocco" data-fr="Maroc">Maroc</span></div>
@@ -250,8 +257,8 @@
 </div>
 <div class="witness-form-wrap">
 <div class="witness-form-intro">
-<h3 data-en="Do you know a witness?" data-fr="Vous connaissez un témoin ?">Vous connaissez un témoin ?</h3>
-<p data-en="Do you, or someone you know, know a Jewish person born in one of these countries who experienced exile? Help us get in touch with them." data-fr="Vous-même, ou quelqu’un de votre entourage, connaissez une personne juive née dans l’un de ces pays et ayant vécu l’exil ? Aidez-nous à entrer en contact avec elle.">Vous-même, ou quelqu’un de votre entourage, connaissez une personne juive née dans l’un de ces pays et ayant vécu l’exil ? Aidez-nous à entrer en contact avec elle.</p>
+<h3 data-en="Share a contact" data-fr="Transmettre un contact">Transmettre un contact</h3>
+<p data-en="A few details will help our team get in touch and learn more about the witness." data-fr="Quelques informations suffisent pour nous permettre de prendre contact et d’en savoir plus sur le témoin.">Quelques informations suffisent pour nous permettre de prendre contact et d’en savoir plus sur le témoin.</p>
 </div>
 <form action="https://formspree.io/f/xyejyndj" class="witness-form" method="POST">
 <input name="_subject" type="hidden" value="MIZRAHIM — Nouvelle mise en relation avec un témoin"/>
@@ -327,6 +334,10 @@
 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r=".8" stroke="none"></circle></svg>
           Instagram
         </a>
+<a aria-label="Suivre MIZRAHIM sur Facebook" class="social-link" href="https://www.facebook.com/share/1JnDbbfySm/?mibextid=wwXIfr" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" viewbox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.2v2.3H7.7V13h2.7v8h3.1Z"/></svg>
+          Facebook
+        </a>
 <a aria-label="Rejoindre le groupe WhatsApp MIZRAHIM" class="social-link" href="https://chat.whatsapp.com/EtIGLvZjme2BwTqyhElXxY?s=cl&amp;p=i&amp;iam=2" rel="noopener noreferrer" target="_blank">
 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M20.2 11.7a8.2 8.2 0 0 1-12.1 7.2L3 20l1.2-4.8a8.2 8.2 0 1 1 16-3.5Z"></path><path d="M8.7 8.2c.3-.5.6-.5.9-.5h.4c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4 0 .6.5.9 1.2 1.6 2.1 2.1.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.3.1.4.3.4.5 0 .3-.2 1.1-.7 1.5-.5.4-1.1.6-1.8.4-1-.2-2.2-.8-3.5-2-1.2-1.1-2-2.5-2.2-3.4-.2-.9.1-1.7.4-2.1Z"></path></svg>
           Groupe WhatsApp
@@ -350,6 +361,9 @@
 <div aria-label="Réseaux sociaux" class="footer-social">
 <a href="https://www.instagram.com/mizrahim.films/" rel="noopener noreferrer" target="_blank">
 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r=".8" stroke="none"></circle></svg>Instagram
+        </a>
+<a aria-label="MIZRAHIM sur Facebook" href="https://www.facebook.com/share/1JnDbbfySm/?mibextid=wwXIfr" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" viewbox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.2v2.3H7.7V13h2.7v8h3.1Z"/></svg>Facebook
         </a>
 <a href="https://chat.whatsapp.com/EtIGLvZjme2BwTqyhElXxY?s=cl&amp;p=i&amp;iam=2" rel="noopener noreferrer" target="_blank">
 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M20.2 11.7a8.2 8.2 0 0 1-12.1 7.2L3 20l1.2-4.8a8.2 8.2 0 1 1 16-3.5Z"></path><path d="M8.7 8.2c.3-.5.6-.5.9-.5h.4c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4 0 .6.5.9 1.2 1.6 2.1 2.1.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.3.1.4.3.4.5 0 .3-.2 1.1-.7 1.5-.5.4-1.1.6-1.8.4-1-.2-2.2-.8-3.5-2-1.2-1.1-2-2.5-2.2-3.4-.2-.9.1-1.7.4-2.1Z"></path></svg>WhatsApp
