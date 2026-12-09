@@ -172,7 +172,7 @@
     .country{cursor:pointer;border:0;text-align:left;width:100%;font:inherit;transition:transform .2s,background .2s}.country:hover,.country[aria-expanded=true]{background:var(--navy2);transform:translateY(-2px)}.country-detail{display:none;grid-column:1/-1;background:rgba(255,255,255,.08);border-left:3px solid var(--ochre);padding:18px 22px;color:#f8f5ef;line-height:1.7}.country-detail.open{display:block}
 
     .replay-frame{position:relative;width:100%;aspect-ratio:16/9;background:#111}.replay-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-    @media(max-width:680px){.hero-logo{max-width:100%}.hero-logo img{max-height:150px}}
+    @media(max-width:680px){.hero:after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:rgba(239,214,176,.68)}.hero-logo{max-width:100%}.hero-logo img{max-height:150px}}
 
   
     .hero-logo{font-family:"IM Fell English SC",var(--serif);font-size:clamp(58px,10vw,118px);font-weight:400;letter-spacing:.13em;line-height:1.04;color:var(--navy);max-width:none;margin:18px 0 8px}
