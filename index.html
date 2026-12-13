@@ -304,16 +304,14 @@
 <div class="form-grid">
 <label><span data-en="Your name" data-fr="Votre nom">Votre nom</span><input autocomplete="name" name="nom_contact" required="" type="text"/></label>
 <label><span data-en="Your email address" data-fr="Votre adresse e-mail">Votre adresse e-mail</span><input autocomplete="email" name="email_contact" required="" type="email"/></label>
-<label><span data-en="Your phone (optional)" data-fr="Votre téléphone (facultatif)">Votre téléphone (facultatif)</span><input autocomplete="tel" name="telephone_contact" type="tel"/></label>
-<label><span data-en="How are you connected to this person?" data-fr="Quel est votre lien avec cette personne ?">Quel est votre lien avec cette personne ?</span><select name="lien_avec_temoin"><option data-en="Choose…" data-fr="Choisir…" value="">Choisir…</option><option data-en="Family" data-fr="Famille" value="Famille">Famille</option><option data-en="Friend or acquaintance" data-fr="Ami ou connaissance" value="Ami ou connaissance">Ami ou connaissance</option><option data-en="Other" data-fr="Autre" value="Autre">Autre</option></select></label>
+<label><span data-en="Your phone" data-fr="Votre téléphone">Votre téléphone</span><input autocomplete="tel" name="telephone_contact" type="tel"/></label>
 <label><span data-en="Witness's name (if known)" data-fr="Prénom et nom du témoin (si connus)">Prénom et nom du témoin (si connus)</span><input name="nom_temoin" type="text"/></label>
 <label><span data-en="Witness's country of birth" data-fr="Pays de naissance du témoin">Pays de naissance du témoin</span><select name="pays_naissance" required=""><option data-en="Choose a country" data-fr="Choisir un pays" value="">Choisir un pays</option><option data-en="Morocco" data-fr="Maroc" value="Maroc">Maroc</option><option data-en="Iraq" data-fr="Irak" value="Irak">Irak</option><option data-en="Tunisia" data-fr="Tunisie" value="Tunisie">Tunisie</option><option data-en="Egypt" data-fr="Égypte" value="Égypte">Égypte</option><option data-en="Yemen" data-fr="Yémen" value="Yémen">Yémen</option><option data-en="Libya" data-fr="Libye" value="Libye">Libye</option><option data-en="Syria" data-fr="Syrie" value="Syrie">Syrie</option><option data-en="Lebanon" data-fr="Liban" value="Liban">Liban</option><option data-en="Other / I don't know" data-fr="Autre / Je ne sais pas" value="Autre">Autre / Je ne sais pas</option></select></label>
 <label><span data-en="Year of birth (approximate is fine)" data-fr="Année de naissance (même approximative)">Année de naissance (même approximative)</span><input max="2026" min="1900" name="annee_naissance" placeholder="Ex. 1938" type="number"/></label>
-<label><span data-en="Did the person leave this country in the context of the exodus?" data-fr="La personne a-t-elle quitté ce pays dans le contexte de l’exil ?">La personne a-t-elle quitté ce pays dans le contexte de l’exil ?</span><select name="depart_exil"><option data-en="I don't know" data-fr="Je ne sais pas" value="">Je ne sais pas</option><option data-en="Yes" data-fr="Oui" value="Oui">Oui</option><option data-en="No" data-fr="Non" value="Non">Non</option></select></label>
 <label><span data-en="Year or period of departure (if known)" data-fr="Année ou période du départ (si connue)">Année ou période du départ (si connue)</span><input name="periode_depart" placeholder="Ex. 1950–1955" type="text"/></label>
 <label><span data-en="Current place of residence (city and country, if known)" data-fr="Lieu de résidence actuel (ville et pays, si connu)">Lieu de résidence actuel (ville et pays, si connu)</span><input name="residence_actuelle" type="text"/></label>
 <label><span data-en="Languages spoken by the witness" data-fr="Langues parlées par le témoin">Langues parlées par le témoin</span><input name="langues" placeholder="Ex. français, arabe, hébreu" type="text"/></label>
-<label class="full"><span data-en="Additional information (optional)" data-fr="Informations complémentaires (facultatif)">Informations complémentaires (facultatif)</span><textarea name="informations" placeholder="Quelques mots sur son parcours, sans entrer dans des détails personnels inutiles…" rows="4"></textarea></label>
+<label class="full"><span data-en="Additional information" data-fr="Informations complémentaires">Informations complémentaires</span><textarea name="informations" data-en-placeholder="Briefly tell us about the witness’s background, your connection to them, and the circumstances of their departure." data-fr-placeholder="Dites-nous en quelques mots le parcours du témoin concerné, votre lien avec lui ou elle, et les conditions de départ." placeholder="Dites-nous en quelques mots le parcours du témoin concerné, votre lien avec lui ou elle, et les conditions de départ." rows="4"></textarea></label>
 </div>
 <label class="consent"><input name="consentement_contact" required="" type="checkbox" value="oui"/><span data-en="I agree that the MIZRAHIM team may contact me about this introduction." data-fr="J’accepte que l’équipe MIZRAHIM me recontacte au sujet de cette mise en relation.">J’accepte que l’équipe MIZRAHIM me recontacte au sujet de cette mise en relation.</span></label>
 <button class="btn form-submit" data-en="Send information" data-fr="Transmettre les informations" type="submit">Transmettre les informations</button>
@@ -431,6 +429,9 @@
           } else el.textContent = value;
         }
       }
+    });
+    document.querySelectorAll("[data-fr-placeholder][data-en-placeholder]").forEach(el => {
+      el.placeholder = el.getAttribute("data-" + lang + "-placeholder");
     });
     langToggle.textContent = lang === "fr" ? "EN" : "FR";
     langToggle.setAttribute("aria-label", lang === "fr" ? "Switch to English" : "Passer en français");
