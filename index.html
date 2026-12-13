@@ -65,7 +65,7 @@
     #temoins{background:var(--sand);color:var(--ink)}
     #temoins h2,#temoins .lead{color:var(--ink)}
     #temoins .kicker{color:#8d1b36}
-    #temoins .country-detail{background:rgba(251,246,240,.74);color:var(--ink)}
+    #pays .country-detail{background:rgba(251,246,240,.96);color:var(--ink)}
     .section-head{max-width:760px;margin-bottom:38px}
     .kicker{color:var(--ochre);text-transform:uppercase;font-weight:bold;font-size:11px;letter-spacing:.19em}
     h2{font-size:clamp(32px,4.2vw,48px);color:var(--navy);margin:10px 0 16px}
@@ -123,7 +123,8 @@
     .small-note{font-size:12px;color:var(--muted)}
     .dark .small-note{color:#cccccc}
     .reveal{opacity:1;transform:none}
-    @media (max-width:900px){
+    @media (max-width:1050px){
+      .project-layout{grid-template-columns:1fr;gap:28px}
       .navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:var(--paper);padding:20px 24px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}
       .navlinks.open{display:flex}.menu-btn{display:inline-block}
       .form-grid{grid-template-columns:1fr}.witness-form .full{grid-column:auto}
@@ -171,7 +172,7 @@
     @media(max-width:680px){.witness-form-wrap{padding:25px 19px;margin-top:30px}.form-grid{grid-template-columns:1fr;gap:18px}.witness-form .full{grid-column:auto}.witness-form .form-submit{width:100%}.witness-form-intro{text-align:left}}
   
     .hero-logo{margin:18px 0 8px;max-width:560px}.hero-logo img{width:100%;height:auto;max-height:210px;object-fit:contain;object-position:left center;mix-blend-mode:screen}
-    .project-copy{max-width:900px}.project-copy p{font:18px/1.8 var(--serif);color:var(--ink)}
+    .project-layout{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:48px;align-items:center}.project-photo{margin:0}.project-photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.project-copy{max-width:none}.project-copy p{font:18px/1.8 var(--serif);color:var(--ink)}
     .legal-notices{padding:28px 0 24px;background:var(--sand);color:var(--muted)}.legal-notices .section-head{margin-bottom:12px}.legal-notices h2{font:600 16px/1.3 var(--sans);color:var(--muted);margin:0}.legal-notices h3{font:700 11px/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#555555;margin:14px 0 4px}.legal-notices .project-copy p{font:12px/1.5 var(--sans);color:var(--muted);margin:3px 0}
     .country{cursor:pointer;border:0;text-align:left;width:100%;font:inherit;transition:transform .2s,background .2s}.country:hover,.country[aria-expanded=true]{background:var(--navy2);transform:translateY(-2px)}.country-detail{display:none;grid-column:1/-1;background:rgba(255,255,255,.08);border-left:3px solid var(--ochre);padding:18px 22px;color:#f8f5ef;line-height:1.7}.country-detail.open{display:block}
 
@@ -194,10 +195,13 @@
 <a aria-label="MIZRAHIM, accueil" class="brand" href="#accueil">MIZRAHIM<small data-en="HISTORY · MEMORY · TRANSMISSION" data-fr="HISTOIRE · MÉMOIRE · TRANSMISSION">HISTOIRE · MÉMOIRE · TRANSMISSION</small></a>
 <nav aria-label="Navigation principale" class="navlinks" id="navlinks">
 <a data-en="The project" data-fr="Le projet" href="#projet">Le projet</a>
+<a data-en="Presentation film" data-fr="Le film" href="#video">Le film</a>
+<a data-en="Countries" data-fr="Les pays" href="#pays">Les pays</a>
 <a data-en="The authors" data-fr="Les auteurs" href="#auteurs">Les auteurs</a>
-<a data-en="Find a witness" data-fr="Recherche de témoin" href="#temoins">Recherche de témoin</a>
+<a data-en="Call for testimonies" data-fr="Appel à témoins" href="#temoins">Appel à témoins</a>
 <a data-en="Media library" data-fr="Médiathèque" href="#mediatheque">Médiathèque</a>
 <a data-en="News" data-fr="Nos actualités" href="#actualites">Nos actualités</a>
+<a data-en="Contact" data-fr="Contact" href="#contact">Contact</a>
 </nav>
 <div class="navtools">
 <button aria-label="Switch language" class="lang" id="langToggle" type="button">EN</button>
@@ -220,6 +224,14 @@
 </div>
 </div>
 </section>
+<section class="section alt" id="projet">
+<div class="wrap project-layout"><figure class="project-photo"><img src="photo-exil.jpg" alt="Une famille marche dans un paysage désertique avec ses bagages."/></figure><div class="project-copy">
+<div class="section-head"><div class="kicker" data-en="The project" data-fr="Le projet">Le projet</div><h2 data-en="A memory to collect and pass on" data-fr="Une mémoire à recueillir et à transmettre">Une mémoire à recueillir et à transmettre</h2></div>
+<p><strong data-en="MIZRAHIM — The Great Uprooting" data-fr="MIZRAHIM — Le grand déracinement">MIZRAHIM — Le grand déracinement</strong> <span data-en="is a project to document and pass on the history of Jewish communities in Arab-Muslim countries and their exile, primarily between 1948 and 1975." data-fr="est un projet de collecte et de transmission consacré à l’histoire des communautés juives des pays arabo-musulmans et à leur exil, principalement entre 1948 et 1975.">est un projet de collecte et de transmission consacré à l’histoire des communautés juives des pays arabo-musulmans et à leur exil, principalement entre 1948 et 1975.</span></p>
+<p data-en="Through filmed interviews with the last direct witnesses, the project seeks to preserve their accounts, memories, and material traces of life before departure: photographs, family documents, correspondence, and objects." data-fr="À travers des entretiens filmés avec les derniers témoins directs, le projet cherche à préserver leurs récits, leurs souvenirs et les traces matérielles de leur vie avant le départ : photographies, documents familiaux, correspondances et objets.">À travers des entretiens filmés avec les derniers témoins directs, le projet cherche à préserver leurs récits, leurs souvenirs et les traces matérielles de leur vie avant le départ : photographies, documents familiaux, correspondances et objets.</p>
+<p data-en="Each testimony will take two complementary forms: a full-length interview for preservation and research, and a short film designed to bring this history to the general public and future generations." data-fr="Chaque témoignage donnera lieu à deux formes complémentaires : un entretien intégral destiné à la conservation et à la recherche, et un film court conçu pour faire connaître cette histoire au grand public et aux générations futures.">Chaque témoignage donnera lieu à deux formes complémentaires : un entretien intégral destiné à la conservation et à la recherche, et un film court conçu pour faire connaître cette histoire au grand public et aux générations futures.</p>
+<p data-en="The collection focuses in particular on Jewish communities from Morocco, Iraq, Tunisia, Egypt, Yemen, Libya, Syria, and Lebanon." data-fr="La collecte concerne notamment les communautés juives du Maroc, d’Irak, de Tunisie, d’Égypte, du Yémen, de Libye, de Syrie et du Liban.">La collecte concerne notamment les communautés juives du Maroc, d’Irak, de Tunisie, d’Égypte, du Yémen, de Libye, de Syrie et du Liban.</p>
+</div></div></section>
 <section class="section" id="video">
 <div class="wrap">
 <div class="section-head">
@@ -232,14 +244,33 @@
 </div>
 </section>
 
-<section class="section alt" id="projet">
-<div class="wrap project-copy">
-<div class="section-head"><div class="kicker" data-en="The project" data-fr="Le projet">Le projet</div><h2 data-en="A memory to collect and pass on" data-fr="Une mémoire à recueillir et à transmettre">Une mémoire à recueillir et à transmettre</h2></div>
-<p><strong data-en="MIZRAHIM — The Great Uprooting" data-fr="MIZRAHIM — Le grand déracinement">MIZRAHIM — Le grand déracinement</strong> <span data-en="is a project to document and pass on the history of Jewish communities in Arab-Muslim countries and their exile, primarily between 1948 and 1975." data-fr="est un projet de collecte et de transmission consacré à l’histoire des communautés juives des pays arabo-musulmans et à leur exil, principalement entre 1948 et 1975.">est un projet de collecte et de transmission consacré à l’histoire des communautés juives des pays arabo-musulmans et à leur exil, principalement entre 1948 et 1975.</span></p>
-<p data-en="Through filmed interviews with the last direct witnesses, the project seeks to preserve their accounts, memories, and material traces of life before departure: photographs, family documents, correspondence, and objects." data-fr="À travers des entretiens filmés avec les derniers témoins directs, le projet cherche à préserver leurs récits, leurs souvenirs et les traces matérielles de leur vie avant le départ : photographies, documents familiaux, correspondances et objets.">À travers des entretiens filmés avec les derniers témoins directs, le projet cherche à préserver leurs récits, leurs souvenirs et les traces matérielles de leur vie avant le départ : photographies, documents familiaux, correspondances et objets.</p>
-<p data-en="Each testimony will take two complementary forms: a full-length interview for preservation and research, and a short film designed to bring this history to the general public and future generations." data-fr="Chaque témoignage donnera lieu à deux formes complémentaires : un entretien intégral destiné à la conservation et à la recherche, et un film court conçu pour faire connaître cette histoire au grand public et aux générations futures.">Chaque témoignage donnera lieu à deux formes complémentaires : un entretien intégral destiné à la conservation et à la recherche, et un film court conçu pour faire connaître cette histoire au grand public et aux générations futures.</p>
-<p data-en="The collection focuses in particular on Jewish communities from Morocco, Iraq, Tunisia, Egypt, Yemen, Libya, Syria, and Lebanon." data-fr="La collecte concerne notamment les communautés juives du Maroc, d’Irak, de Tunisie, d’Égypte, du Yémen, de Libye, de Syrie et du Liban.">La collecte concerne notamment les communautés juives du Maroc, d’Irak, de Tunisie, d’Égypte, du Yémen, de Libye, de Syrie et du Liban.</p>
-</div></section>
+
+
+<section class="section alt" id="pays">
+<div class="wrap">
+<div class="section-head"><div class="kicker" data-en="Countries" data-fr="Les pays">Les pays</div><h2 data-en="The countries of departure" data-fr="Les pays de départ">Les pays de départ</h2></div>
+<div class="country-grid">
+<button class="country" type="button" aria-expanded="false" aria-controls="country-info-0" onclick="toggleCountry(this,'country-info-0')"><span data-en="Morocco" data-fr="Maroc">Maroc</span></button>
+<div class="country-detail" id="country-info-0" data-fr="Les communautés juives du Maroc étaient anciennes et diverses, avec des centres urbains et des communautés rurales. Les départs se sont accélérés au cours des décennies qui ont suivi la Seconde Guerre mondiale et la création d’Israël." data-en="The Jewish communities of Morocco were long-established and diverse, with both urban centres and rural communities. Departures accelerated in the decades following the Second World War and the creation of Israel.">Les communautés juives du Maroc étaient anciennes et diverses, avec des centres urbains et des communautés rurales. Les départs se sont accélérés au cours des décennies qui ont suivi la Seconde Guerre mondiale et la création d’Israël.</div>
+<button class="country" type="button" aria-expanded="false" aria-controls="country-info-8" onclick="toggleCountry(this,'country-info-8')"><span data-en="Algeria" data-fr="Algérie">Algérie</span></button>
+<div class="country-detail" id="country-info-8" data-fr="La communauté juive d’Algérie, présente depuis l’Antiquité, a connu des départs massifs autour de l’indépendance du pays en 1962." data-en="Algeria’s Jewish community had been present since antiquity and experienced mass departures around the country’s independence in 1962.">La communauté juive d’Algérie, présente depuis l’Antiquité, a connu des départs massifs autour de l’indépendance du pays en 1962.</div>
+<button class="country" type="button" aria-expanded="false" aria-controls="country-info-1" onclick="toggleCountry(this,'country-info-1')"><span data-en="Iraq" data-fr="Irak">Irak</span></button>
+<div class="country-detail" id="country-info-1" data-fr="La communauté juive d’Irak, présente depuis l’Antiquité, était particulièrement importante à Bagdad. La grande majorité des Juifs irakiens a quitté le pays au début des années 1950." data-en="The Jewish community of Iraq had been present since antiquity and was particularly large in Baghdad. The vast majority of Iraqi Jews left the country in the early 1950s.">La communauté juive d’Irak, présente depuis l’Antiquité, était particulièrement importante à Bagdad. La grande majorité des Juifs irakiens a quitté le pays au début des années 1950.</div>
+<button class="country" type="button" aria-expanded="false" aria-controls="country-info-2" onclick="toggleCountry(this,'country-info-2')"><span data-en="Tunisia" data-fr="Tunisie">Tunisie</span></button>
+<div class="country-detail" id="country-info-2" data-fr="La présence juive en Tunisie remonte à l’Antiquité. Les départs se sont déroulés en plusieurs vagues, notamment autour de l’indépendance du pays et dans les années qui ont suivi." data-en="Jewish presence in Tunisia dates back to antiquity. Departures took place in several waves, particularly around the country’s independence and in the years that followed.">La présence juive en Tunisie remonte à l’Antiquité. Les départs se sont déroulés en plusieurs vagues, notamment autour de l’indépendance du pays et dans les années qui ont suivi.</div>
+<button class="country" type="button" aria-expanded="false" aria-controls="country-info-3" onclick="toggleCountry(this,'country-info-3')"><span data-en="Egypt" data-fr="Égypte">Égypte</span></button>
+<div class="country-detail" id="country-info-3" data-fr="Les communautés juives d’Égypte étaient diverses, notamment au Caire et à Alexandrie. Les départs se sont intensifiés dans les années 1940 et 1950, puis lors des tensions régionales des décennies suivantes." data-en="Egypt’s Jewish communities were diverse, particularly in Cairo and Alexandria. Departures intensified in the 1940s and 1950s, and again amid regional tensions in the following decades.">Les communautés juives d’Égypte étaient diverses, notamment au Caire et à Alexandrie. Les départs se sont intensifiés dans les années 1940 et 1950, puis lors des tensions régionales des décennies suivantes.</div>
+<button class="country" type="button" aria-expanded="false" aria-controls="country-info-4" onclick="toggleCountry(this,'country-info-4')"><span data-en="Yemen" data-fr="Yémen">Yémen</span></button>
+<div class="country-detail" id="country-info-4" data-fr="La communauté juive du Yémen avait une histoire pluriséculaire. Une grande partie de ses membres a quitté le pays à la fin des années 1940 et au début des années 1950." data-en="Yemen’s Jewish community had a centuries-old history. A large proportion of its members left the country in the late 1940s and early 1950s.">La communauté juive du Yémen avait une histoire pluriséculaire. Une grande partie de ses membres a quitté le pays à la fin des années 1940 et au début des années 1950.</div>
+<button class="country" type="button" aria-expanded="false" aria-controls="country-info-5" onclick="toggleCountry(this,'country-info-5')"><span data-en="Libya" data-fr="Libye">Libye</span></button>
+<div class="country-detail" id="country-info-5" data-fr="La communauté juive de Libye, notamment à Tripoli et Benghazi, a connu des départs successifs, accélérés par les violences et les tensions politiques du milieu du XXe siècle." data-en="Libya’s Jewish community, notably in Tripoli and Benghazi, experienced successive waves of departure, accelerated by violence and political tensions in the mid-20th century.">La communauté juive de Libye, notamment à Tripoli et Benghazi, a connu des départs successifs, accélérés par les violences et les tensions politiques du milieu du XXe siècle.</div>
+<button class="country" type="button" aria-expanded="false" aria-controls="country-info-6" onclick="toggleCountry(this,'country-info-6')"><span data-en="Syria" data-fr="Syrie">Syrie</span></button>
+<div class="country-detail" id="country-info-6" data-fr="Les communautés juives de Damas, d’Alep et d’autres villes syriennes étaient anciennes. Les restrictions et les tensions politiques ont progressivement conduit à leur départ." data-en="The Jewish communities of Damascus, Aleppo and other Syrian cities had a long history. Restrictions and political tensions gradually led to their departure.">Les communautés juives de Damas, d’Alep et d’autres villes syriennes étaient anciennes. Les restrictions et les tensions politiques ont progressivement conduit à leur départ.</div>
+<button class="country" type="button" aria-expanded="false" aria-controls="country-info-7" onclick="toggleCountry(this,'country-info-7')"><span data-en="Lebanon" data-fr="Liban">Liban</span></button>
+<div class="country-detail" id="country-info-7" data-fr="Le Liban a accueilli une communauté juive historiquement plus réduite, principalement à Beyrouth. Les départs se sont accentués avec les tensions régionales puis la guerre civile." data-en="Lebanon was home to a historically smaller Jewish community, mainly in Beirut. Departures increased amid regional tensions and later the civil war.">Le Liban a accueilli une communauté juive historiquement plus réduite, principalement à Beyrouth. Les départs se sont accentués avec les tensions régionales puis la guerre civile.</div>
+</div>
+</div>
+</section>
 
 <section class="section" id="auteurs">
 <div class="wrap">
@@ -274,26 +305,7 @@
 <div class="section-head">
 <div class="kicker" data-en="CALL FOR TESTIMONIES" data-fr="APPEL À TÉMOIGNAGES">APPEL À TÉMOIGNAGES</div>
 </div>
-<div class="country-grid witness-countries">
-<button class="country" type="button" aria-expanded="false" aria-controls="country-info-0" onclick="toggleCountry(this,'country-info-0')"><span data-en="Morocco" data-fr="Maroc">Maroc</span></button>
-<div class="country-detail" id="country-info-0" data-fr="Les communautés juives du Maroc étaient anciennes et diverses, avec des centres urbains et des communautés rurales. Les départs se sont accélérés au cours des décennies qui ont suivi la Seconde Guerre mondiale et la création d’Israël." data-en="The Jewish communities of Morocco were long-established and diverse, with both urban centres and rural communities. Departures accelerated in the decades following the Second World War and the creation of Israel.">Les communautés juives du Maroc étaient anciennes et diverses, avec des centres urbains et des communautés rurales. Les départs se sont accélérés au cours des décennies qui ont suivi la Seconde Guerre mondiale et la création d’Israël.</div>
-<button class="country" type="button" aria-expanded="false" aria-controls="country-info-8" onclick="toggleCountry(this,'country-info-8')"><span data-en="Algeria" data-fr="Algérie">Algérie</span></button>
-<div class="country-detail" id="country-info-8" data-fr="La communauté juive d’Algérie, présente depuis l’Antiquité, a connu des départs massifs autour de l’indépendance du pays en 1962." data-en="Algeria’s Jewish community had been present since antiquity and experienced mass departures around the country’s independence in 1962.">La communauté juive d’Algérie, présente depuis l’Antiquité, a connu des départs massifs autour de l’indépendance du pays en 1962.</div>
-<button class="country" type="button" aria-expanded="false" aria-controls="country-info-1" onclick="toggleCountry(this,'country-info-1')"><span data-en="Iraq" data-fr="Irak">Irak</span></button>
-<div class="country-detail" id="country-info-1" data-fr="La communauté juive d’Irak, présente depuis l’Antiquité, était particulièrement importante à Bagdad. La grande majorité des Juifs irakiens a quitté le pays au début des années 1950." data-en="The Jewish community of Iraq had been present since antiquity and was particularly large in Baghdad. The vast majority of Iraqi Jews left the country in the early 1950s.">La communauté juive d’Irak, présente depuis l’Antiquité, était particulièrement importante à Bagdad. La grande majorité des Juifs irakiens a quitté le pays au début des années 1950.</div>
-<button class="country" type="button" aria-expanded="false" aria-controls="country-info-2" onclick="toggleCountry(this,'country-info-2')"><span data-en="Tunisia" data-fr="Tunisie">Tunisie</span></button>
-<div class="country-detail" id="country-info-2" data-fr="La présence juive en Tunisie remonte à l’Antiquité. Les départs se sont déroulés en plusieurs vagues, notamment autour de l’indépendance du pays et dans les années qui ont suivi." data-en="Jewish presence in Tunisia dates back to antiquity. Departures took place in several waves, particularly around the country’s independence and in the years that followed.">La présence juive en Tunisie remonte à l’Antiquité. Les départs se sont déroulés en plusieurs vagues, notamment autour de l’indépendance du pays et dans les années qui ont suivi.</div>
-<button class="country" type="button" aria-expanded="false" aria-controls="country-info-3" onclick="toggleCountry(this,'country-info-3')"><span data-en="Egypt" data-fr="Égypte">Égypte</span></button>
-<div class="country-detail" id="country-info-3" data-fr="Les communautés juives d’Égypte étaient diverses, notamment au Caire et à Alexandrie. Les départs se sont intensifiés dans les années 1940 et 1950, puis lors des tensions régionales des décennies suivantes." data-en="Egypt’s Jewish communities were diverse, particularly in Cairo and Alexandria. Departures intensified in the 1940s and 1950s, and again amid regional tensions in the following decades.">Les communautés juives d’Égypte étaient diverses, notamment au Caire et à Alexandrie. Les départs se sont intensifiés dans les années 1940 et 1950, puis lors des tensions régionales des décennies suivantes.</div>
-<button class="country" type="button" aria-expanded="false" aria-controls="country-info-4" onclick="toggleCountry(this,'country-info-4')"><span data-en="Yemen" data-fr="Yémen">Yémen</span></button>
-<div class="country-detail" id="country-info-4" data-fr="La communauté juive du Yémen avait une histoire pluriséculaire. Une grande partie de ses membres a quitté le pays à la fin des années 1940 et au début des années 1950." data-en="Yemen’s Jewish community had a centuries-old history. A large proportion of its members left the country in the late 1940s and early 1950s.">La communauté juive du Yémen avait une histoire pluriséculaire. Une grande partie de ses membres a quitté le pays à la fin des années 1940 et au début des années 1950.</div>
-<button class="country" type="button" aria-expanded="false" aria-controls="country-info-5" onclick="toggleCountry(this,'country-info-5')"><span data-en="Libya" data-fr="Libye">Libye</span></button>
-<div class="country-detail" id="country-info-5" data-fr="La communauté juive de Libye, notamment à Tripoli et Benghazi, a connu des départs successifs, accélérés par les violences et les tensions politiques du milieu du XXe siècle." data-en="Libya’s Jewish community, notably in Tripoli and Benghazi, experienced successive waves of departure, accelerated by violence and political tensions in the mid-20th century.">La communauté juive de Libye, notamment à Tripoli et Benghazi, a connu des départs successifs, accélérés par les violences et les tensions politiques du milieu du XXe siècle.</div>
-<button class="country" type="button" aria-expanded="false" aria-controls="country-info-6" onclick="toggleCountry(this,'country-info-6')"><span data-en="Syria" data-fr="Syrie">Syrie</span></button>
-<div class="country-detail" id="country-info-6" data-fr="Les communautés juives de Damas, d’Alep et d’autres villes syriennes étaient anciennes. Les restrictions et les tensions politiques ont progressivement conduit à leur départ." data-en="The Jewish communities of Damascus, Aleppo and other Syrian cities had a long history. Restrictions and political tensions gradually led to their departure.">Les communautés juives de Damas, d’Alep et d’autres villes syriennes étaient anciennes. Les restrictions et les tensions politiques ont progressivement conduit à leur départ.</div>
-<button class="country" type="button" aria-expanded="false" aria-controls="country-info-7" onclick="toggleCountry(this,'country-info-7')"><span data-en="Lebanon" data-fr="Liban">Liban</span></button>
-<div class="country-detail" id="country-info-7" data-fr="Le Liban a accueilli une communauté juive historiquement plus réduite, principalement à Beyrouth. Les départs se sont accentués avec les tensions régionales puis la guerre civile." data-en="Lebanon was home to a historically smaller Jewish community, mainly in Beirut. Departures increased amid regional tensions and later the civil war.">Le Liban a accueilli une communauté juive historiquement plus réduite, principalement à Beyrouth. Les départs se sont accentués avec les tensions régionales puis la guerre civile.</div>
-</div>
+
 <div class="witness-form-wrap">
 <div class="witness-form-intro">
 <h3 data-en="Are you a witness or do you know one?" data-fr="Vous êtes ou vous connaissez un témoin ?">Vous êtes ou vous connaissez un témoin ?</h3>
@@ -333,7 +345,13 @@
 </div>
 </section>
 
-<section class="section" id="actualites"><div class="wrap"><div class="section-head"><div class="kicker" data-en="News" data-fr="Nos actualités">Nos actualités</div><h2>Georges Bensoussan — conférence du 30 novembre 2026</h2><p class="lead">Retrouvez la conférence consacrée à l’exil des Juifs des pays arabo-musulmans.</p></div><div class="replay-frame"><iframe src="https://www.youtube-nocookie.com/embed/A4oGW6BxqTk" title="Conférence de Georges Bensoussan — 30 novembre 2026" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div></section>
+<section class="section" id="actualites">
+<div class="wrap">
+<div class="section-head"><div class="kicker" data-en="News" data-fr="Nos actualités">Nos actualités</div><h2 data-en="Our first witnesses" data-fr="Nos premiers témoins">Nos premiers témoins</h2><p class="lead" data-en="Meet Sylvain, born in Tunisia; Arlette, born in Egypt; Davide, born in Libya; and Léon, from Morocco." data-fr="Rencontres avec Sylvain, né en Tunisie ; Arlette, née en Égypte ; Davide, né en Libye ; et Léon, du Maroc.">Rencontres avec Sylvain, né en Tunisie ; Arlette, née en Égypte ; Davide, né en Libye ; et Léon, du Maroc.</p></div>
+<div class="section-head"><h3 data-en="Georges Bensoussan — talk, November 30, 2026" data-fr="Georges Bensoussan — conférence du 30 novembre 2026">Georges Bensoussan — conférence du 30 novembre 2026</h3><p class="lead" data-en="Watch the talk about the exile of Jews from Arab-Muslim countries." data-fr="Retrouvez la conférence consacrée à l’exil des Juifs des pays arabo-musulmans.">Retrouvez la conférence consacrée à l’exil des Juifs des pays arabo-musulmans.</p></div>
+<div class="replay-frame"><iframe src="https://www.youtube-nocookie.com/embed/A4oGW6BxqTk" title="Conférence de Georges Bensoussan — 30 novembre 2026" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+</div>
+</section>
 
 
 <section class="section alt" id="contact">
@@ -368,7 +386,7 @@
 </div>
 <div class="project-copy">
 <h3 data-en="Publisher" data-fr="Éditeur du site">Éditeur du site</h3>
-<p>Lullah-Mae Korchia</p>
+<p data-en="Association Mizrahim" data-fr="Association Mizrahim">Association Mizrahim</p>
 <p><span data-en="Email" data-fr="Courriel">Courriel</span> : <a href="mailto:mizrahim.info@gmail.com">mizrahim.info@gmail.com</a></p>
 <p><span data-en="Telephone" data-fr="Téléphone">Téléphone</span> : <a href="tel:+972557726082">+972-55-772-6082</a></p>
 <h3 data-en="Publishing director" data-fr="Directeur de la publication">Directeur de la publication</h3>
