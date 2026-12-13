@@ -124,7 +124,6 @@
     .dark .small-note{color:#cccccc}
     .reveal{opacity:1;transform:none}
     @media (max-width:1050px){
-      .project-layout{grid-template-columns:1fr;gap:28px}
       .navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:var(--paper);padding:20px 24px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}
       .navlinks.open{display:flex}.menu-btn{display:inline-block}
       .form-grid{grid-template-columns:1fr}.witness-form .full{grid-column:auto}
@@ -134,6 +133,7 @@
       .country-grid{grid-template-columns:repeat(2,1fr)}
       .author{grid-template-columns:130px 1fr}.author-photo{width:130px}
       .books{grid-template-columns:repeat(2,1fr)}
+      .partners-grid{grid-template-columns:1fr}
     }
     @media (max-width:560px){
       .wrap{width:min(100% - 30px,1160px)}
@@ -172,7 +172,8 @@
     @media(max-width:680px){.witness-form-wrap{padding:25px 19px;margin-top:30px}.form-grid{grid-template-columns:1fr;gap:18px}.witness-form .full{grid-column:auto}.witness-form .form-submit{width:100%}.witness-form-intro{text-align:left}}
   
     .hero-logo{margin:18px 0 8px;max-width:560px}.hero-logo img{width:100%;height:auto;max-height:210px;object-fit:contain;object-position:left center;mix-blend-mode:screen}
-    .project-layout{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:48px;align-items:center}.project-photo{margin:0}.project-photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.project-copy{max-width:none}.project-copy p{font:18px/1.8 var(--serif);color:var(--ink)}
+    .project-copy{max-width:900px}.project-photo{margin:0 auto 30px}.project-photo img{display:block;width:100%;height:auto;border:1px solid var(--line)}.project-copy p{font:18px/1.8 var(--serif);color:var(--ink)}
+    .partners-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:840px;margin:0 auto}.partner-logo-card{display:flex;align-items:center;justify-content:center;min-height:150px;padding:22px;background:#fff;border:1px solid var(--line)}.partner-logo-card img{display:block;max-width:100%;max-height:110px;object-fit:contain}
     .legal-notices{padding:28px 0 24px;background:var(--sand);color:var(--muted)}.legal-notices .section-head{margin-bottom:12px}.legal-notices h2{font:600 16px/1.3 var(--sans);color:var(--muted);margin:0}.legal-notices h3{font:700 11px/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#555555;margin:14px 0 4px}.legal-notices .project-copy p{font:12px/1.5 var(--sans);color:var(--muted);margin:3px 0}
     .country{cursor:pointer;border:0;text-align:left;width:100%;font:inherit;transition:transform .2s,background .2s}.country:hover,.country[aria-expanded=true]{background:var(--navy2);transform:translateY(-2px)}.country-detail{display:none;grid-column:1/-1;background:rgba(255,255,255,.08);border-left:3px solid var(--ochre);padding:18px 22px;color:#f8f5ef;line-height:1.7}.country-detail.open{display:block}
 
@@ -225,13 +226,13 @@
 </div>
 </section>
 <section class="section alt" id="projet">
-<div class="wrap project-layout"><figure class="project-photo"><img src="photo-exil.jpg" alt="Une famille marche dans un paysage désertique avec ses bagages."/></figure><div class="project-copy">
+<div class="wrap project-copy"><figure class="project-photo"><img src="photo-exil-net.png" alt="Une famille marche dans un paysage désertique avec ses bagages."/></figure>
 <div class="section-head"><div class="kicker" data-en="The project" data-fr="Le projet">Le projet</div><h2 data-en="A memory to collect and pass on" data-fr="Une mémoire à recueillir et à transmettre">Une mémoire à recueillir et à transmettre</h2></div>
 <p><strong data-en="MIZRAHIM — The Great Uprooting" data-fr="MIZRAHIM — Le grand déracinement">MIZRAHIM — Le grand déracinement</strong> <span data-en="is a project to document and pass on the history of Jewish communities in Arab-Muslim countries and their exile, primarily between 1948 and 1975." data-fr="est un projet de collecte et de transmission consacré à l’histoire des communautés juives des pays arabo-musulmans et à leur exil, principalement entre 1948 et 1975.">est un projet de collecte et de transmission consacré à l’histoire des communautés juives des pays arabo-musulmans et à leur exil, principalement entre 1948 et 1975.</span></p>
 <p data-en="Through filmed interviews with the last direct witnesses, the project seeks to preserve their accounts, memories, and material traces of life before departure: photographs, family documents, correspondence, and objects." data-fr="À travers des entretiens filmés avec les derniers témoins directs, le projet cherche à préserver leurs récits, leurs souvenirs et les traces matérielles de leur vie avant le départ : photographies, documents familiaux, correspondances et objets.">À travers des entretiens filmés avec les derniers témoins directs, le projet cherche à préserver leurs récits, leurs souvenirs et les traces matérielles de leur vie avant le départ : photographies, documents familiaux, correspondances et objets.</p>
 <p data-en="Each testimony will take two complementary forms: a full-length interview for preservation and research, and a short film designed to bring this history to the general public and future generations." data-fr="Chaque témoignage donnera lieu à deux formes complémentaires : un entretien intégral destiné à la conservation et à la recherche, et un film court conçu pour faire connaître cette histoire au grand public et aux générations futures.">Chaque témoignage donnera lieu à deux formes complémentaires : un entretien intégral destiné à la conservation et à la recherche, et un film court conçu pour faire connaître cette histoire au grand public et aux générations futures.</p>
 <p data-en="The collection focuses in particular on Jewish communities from Morocco, Iraq, Tunisia, Egypt, Yemen, Libya, Syria, and Lebanon." data-fr="La collecte concerne notamment les communautés juives du Maroc, d’Irak, de Tunisie, d’Égypte, du Yémen, de Libye, de Syrie et du Liban.">La collecte concerne notamment les communautés juives du Maroc, d’Irak, de Tunisie, d’Égypte, du Yémen, de Libye, de Syrie et du Liban.</p>
-</div></div></section>
+</div></section>
 <section class="section" id="video">
 <div class="wrap">
 <div class="section-head">
@@ -284,8 +285,8 @@
 <div>
 <h3>Georges Bensoussan</h3>
 <div class="role" data-en="Historian · Project author" data-fr="Historien · Auteur du projet">Historien · Auteur du projet</div>
-<p data-en="A historian born in Morocco, specialising in the Shoah, Zionism and the end of the Judeo-Arab world. He directed the Revue d’histoire de la Shoah at the Mémorial de la Shoah for twenty-six years." data-fr="Historien né au Maroc, spécialiste de la Shoah, du sionisme et de la fin du monde judéo-arabe. Il a dirigé pendant vingt-six ans la Revue d’histoire de la Shoah au Mémorial de la Shoah.">Historien né au Maroc, spécialiste de la Shoah, du sionisme et de la fin du monde judéo-arabe. Il a dirigé pendant vingt-six ans la Revue d’histoire de la Shoah au Mémorial de la Shoah.</p>
-<p data-en="Author of numerous books, including Juifs en pays arabes. Le grand déracinement, 1850–1975, published by Tallandier in 2012." data-fr="Auteur de nombreux ouvrages, notamment Juifs en pays arabes. Le grand déracinement, 1850–1975, publié chez Tallandier en 2012.">Auteur de nombreux ouvrages, notamment <em>Juifs en pays arabes. Le grand déracinement, 1850–1975</em>, publié chez Tallandier en 2012.</p>
+<p data-en="Georges Bensoussan is an agrégé in history and holds the French habilitation to supervise research (HDR, 2003). After completing his secondary and higher education in Paris (doctorate in history, Paris I, 1981), he taught at secondary schools and universities for several years. From 1993, he directed the journal of the Shoah Memorial in Paris, where he was appointed editorial director in 2002." data-fr="Georges Bensoussan est agrégé d’histoire et habilité à diriger des recherches (HDR, 2003). Après des études secondaires et supérieures à Paris (doctorat d’histoire, Paris I, 1981), il enseigne plusieurs années au lycée et à l’université. À partir de 1993, il dirige la revue du Mémorial de la Shoah à Paris. Il est nommé responsable éditorial du Mémorial en 2002.">Georges Bensoussan est agrégé d’histoire et habilité à diriger des recherches (HDR, 2003). Après des études secondaires et supérieures à Paris (doctorat d’histoire, Paris I, 1981), il enseigne plusieurs années au lycée et à l’université. À partir de 1993, il dirige la revue du Mémorial de la Shoah à Paris. Il est nommé responsable éditorial du Mémorial en 2002.</p>
+<p data-en="His books include Histoire de la Shoah (PUF, 1996; 8th edition, 2025), Europe, une passion génocidaire (Fayard, 2006), Un Nom impérissable. Israël, le sionisme et la destruction des Juifs d’Europe (Seuil, 2008), Juifs en pays arabes. Le grand déracinement, 1850–1975 (Tallandier, 2012), Les Juifs du monde arabe. La question interdite (Odile Jacob, 4 January 2017), L’Alliance israélite universelle. Juifs d’Orient, Lumières d’Occident, 1860–2020 (Albin Michel, 2020), Les Origines du conflit israélo-arabe, 1870–1950 (PUF, 2023), and Une Nouvelle histoire du sionisme, 1860–1950 (Gallimard, 2026). His books have been translated into ten languages." data-fr="Il a notamment publié Histoire de la Shoah (PUF, 1996, 8e édition 2025), Europe, une passion génocidaire (Fayard, 2006), Un Nom impérissable. Israël, le sionisme et la destruction des Juifs d’Europe (Seuil, 2008), Juifs en pays arabes. Le grand déracinement, 1850–1975 (Tallandier, 2012), Les Juifs du monde arabe. La question interdite (Odile Jacob, 4 janvier 2017), L’Alliance israélite universelle. Juifs d’Orient, Lumières d’Occident, 1860–2020 (Albin Michel, 2020), Les Origines du conflit israélo-arabe, 1870–1950 (PUF, 2023) et Une Nouvelle histoire du sionisme, 1860–1950 (Gallimard, 2026). Ses livres ont été traduits dans dix langues.">Il a notamment publié Histoire de la Shoah (PUF, 1996, 8e édition 2025), Europe, une passion génocidaire (Fayard, 2006), Un Nom impérissable. Israël, le sionisme et la destruction des Juifs d’Europe (Seuil, 2008), Juifs en pays arabes. Le grand déracinement, 1850–1975 (Tallandier, 2012), Les Juifs du monde arabe. La question interdite (Odile Jacob, 4 janvier 2017), L’Alliance israélite universelle. Juifs d’Orient, Lumières d’Occident, 1860–2020 (Albin Michel, 2020), Les Origines du conflit israélo-arabe, 1870–1950 (PUF, 2023) et Une Nouvelle histoire du sionisme, 1860–1950 (Gallimard, 2026). Ses livres ont été traduits dans dix langues.</p>
 </div>
 </article>
 <article class="author">
@@ -376,6 +377,15 @@
           Groupe WhatsApp
         </a>
 </div>
+</div>
+</div>
+</section>
+<section class="section alt" id="partenaires">
+<div class="wrap">
+<div class="section-head"><div class="kicker" data-en="Partners" data-fr="Partenaires">Partenaires</div><h2 data-en="Our partners" data-fr="Nos partenaires">Nos partenaires</h2></div>
+<div aria-label="Nos partenaires" class="partners-grid">
+<a aria-label="QUI-VIVE ASSOCIATION" class="partner-logo-card" href="https://www.helloasso.com/associations/qui-vive-association" rel="noopener noreferrer" target="_blank"><img alt="Logo Qui Vive" loading="lazy" src="logo-qui-vive.webp"/></a>
+<a aria-label="The Last Ones Foundation" class="partner-logo-card" href="https://thelastones.com/" rel="noopener noreferrer" target="_blank"><img alt="Logo The Last Ones Foundation" loading="lazy" src="logo-the-last-ones.jpeg"/></a>
 </div>
 </div>
 </section>
