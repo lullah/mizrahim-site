@@ -52,7 +52,7 @@
     h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.12}
     h1{font-size:clamp(43px,6.2vw,78px);letter-spacing:.025em;margin:20px 0 12px}
     .hero-sub{font-family:var(--serif);font-size:clamp(18px,2.4vw,27px);font-style:italic;color:#211e1b;max-width:650px}
-    .hero-copy{width:min(100%,590px);color:#211e1b;font-size:clamp(16px,1.5vw,19px);line-height:1.6;margin:clamp(18px,2.2vw,26px) 0 clamp(20px,2.5vw,30px)}
+    .hero-copy{width:min(100%,590px);color:#211e1b;font-size:clamp(16px,1.5vw,19px);line-height:1.6;margin:clamp(18px,2.2vw,26px) 0 clamp(20px,2.5vw,30px)}.hero-copy span{display:block}
     .actions{display:flex;gap:12px;flex-wrap:wrap}
     .btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;padding:13px 19px;border:1px solid var(--ochre);background:var(--ochre);color:#fff;font-size:12px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;transition:.2s}
     .btn:hover{transform:translateY(-2px);background:#68152c}
@@ -193,7 +193,7 @@
     @media(max-width:680px){.hero:after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:rgba(251,246,240,.74)}.hero-logo{max-width:100%}.hero-logo img{max-height:150px}}
 
   
-    .hero-logo{font-family:"IM Fell English SC",var(--serif);font-size:clamp(58px,10vw,118px);font-weight:400;letter-spacing:.13em;line-height:1.04;color:var(--navy);max-width:none;margin:18px 0 8px}
+    .hero-logo{font-family:"IM Fell English SC",var(--serif);font-size:clamp(58px,10vw,118px);font-weight:400;letter-spacing:.13em;line-height:1.04;color:var(--navy);max-width:none;margin:18px 0 2px}
     @media (max-width:560px){
       .hero-inner{grid-template-columns:minmax(0,1fr)}
       .hero-inner>div{min-width:0}
@@ -227,7 +227,7 @@
 <div class="eyebrow" data-en="An audiovisual collection" data-fr="Une collection audiovisuelle">Une collection audiovisuelle</div>
 <h1 class="hero-logo">MIZRAHIM</h1>
 <div class="hero-sub" data-en="1948–1975: The end of Jewish communities in the Arab world" data-fr="1948–1975 : la fin des Juifs du monde arabe">1948–1975 : la fin des Juifs du monde arabe</div>
-<p class="hero-copy" data-en="They lived through exile. They tell their stories. We film them." data-fr="Ils ont vécu l’exil. Ils le racontent. Nous les filmons.">Ils ont vécu l’exil. Ils le racontent. Nous les filmons.</p>
+<p class="hero-copy"><span data-en="They lived through exile." data-fr="Ils ont vécu l’exil.">Ils ont vécu l’exil.</span><span data-en="They tell their stories." data-fr="Ils le racontent.">Ils le racontent.</span><span data-en="We film them." data-fr="Nous les filmons.">Nous les filmons.</span></p>
 <div class="actions">
 <a class="btn" data-en="The project" data-fr="Le projet" href="#projet">Le projet</a>
 <a class="btn outline" data-en="Share a witness’s details" data-fr="Proposer un témoin" href="#temoins">Proposer un témoin</a>
