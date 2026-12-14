@@ -67,6 +67,9 @@
     #temoins .kicker{color:#8d1b36}
     #pays .country-detail{background:rgba(251,246,240,.96);color:var(--ink)}
     .section-head{max-width:760px;margin-bottom:38px}
+    .section-title{display:table;margin:0 0 18px;font-size:clamp(36px,4.5vw,52px);font-weight:700;text-decoration:underline;text-decoration-color:var(--ochre);text-decoration-thickness:3px;text-underline-offset:9px}
+    .section-subtitle{font-size:clamp(22px,2.6vw,30px);margin:0 0 16px}
+    .section.dark .section-title{color:#fff;text-decoration-color:#c8a56d}
     .witness-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:0 0 52px}
     .witness-card{overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
     .witness-photo{aspect-ratio:16/9;background:#2b2522}
@@ -215,6 +218,7 @@
 <a data-en="About us" data-fr="Qui sommes-nous" href="#auteurs">Qui sommes-nous</a>
 <a data-en="Media library" data-fr="Médiathèque" href="#mediatheque">Médiathèque</a>
 <a data-en="Contact" data-fr="Contact" href="#contact">Contact</a>
+<a data-en="Partners" data-fr="Partenaires" href="#partenaires">Partenaires</a>
 </nav>
 <div class="navtools">
 <button aria-label="Switch language" class="lang" id="langToggle" type="button">EN</button>
@@ -240,7 +244,7 @@
 <section class="section alt" id="projet">
 <div class="wrap project-copy">
 <figure class="project-photo"><img src="photo-exil-net.jpg" alt="Une famille marche dans un paysage désertique avec ses bagages."/></figure>
-<div class="section-head"><div class="kicker" data-en="The project" data-fr="Le projet">Le projet</div><h2 data-en="A memory to collect and pass on" data-fr="Une mémoire à recueillir et à transmettre">Une mémoire à recueillir et à transmettre</h2></div>
+<div class="section-head"><h2 class="section-title" data-en="The project" data-fr="Le projet">Le projet</h2><h3 class="section-subtitle" data-en="A memory to collect and pass on" data-fr="Une mémoire à recueillir et à transmettre">Une mémoire à recueillir et à transmettre</h3></div>
 <p><strong data-en="MIZRAHIM" data-fr="MIZRAHIM">MIZRAHIM</strong> <span data-en="is a project to document and pass on the history of Jewish communities in Arab-Muslim countries and their exile, primarily between 1948 and 1975." data-fr="est un projet de collecte et de transmission consacré à l’histoire des communautés juives des pays arabo-musulmans et à leur exil, principalement entre 1948 et 1975.">est un projet de collecte et de transmission consacré à l’histoire des communautés juives des pays arabo-musulmans et à leur exil, principalement entre 1948 et 1975.</span></p>
 <p data-en="Through filmed interviews with the last direct witnesses, the project seeks to preserve their accounts, memories, and material traces of life before departure: photographs, family documents, correspondence, and objects." data-fr="À travers des entretiens filmés avec les derniers témoins directs, le projet cherche à préserver leurs récits, leurs souvenirs et les traces matérielles de leur vie avant le départ : photographies, documents familiaux, correspondances et objets.">À travers des entretiens filmés avec les derniers témoins directs, le projet cherche à préserver leurs récits, leurs souvenirs et les traces matérielles de leur vie avant le départ : photographies, documents familiaux, correspondances et objets.</p>
 <p data-en="Each testimony will take two complementary forms: a full-length interview for preservation and research, and a short film designed to bring this history to the general public and future generations." data-fr="Chaque témoignage donnera lieu à deux formes complémentaires : un entretien intégral destiné à la conservation et à la recherche, et un film court conçu pour faire connaître cette histoire au grand public et aux générations futures.">Chaque témoignage donnera lieu à deux formes complémentaires : un entretien intégral destiné à la conservation et à la recherche, et un film court conçu pour faire connaître cette histoire au grand public et aux générations futures.</p>
@@ -255,8 +259,8 @@
 </ul>
 </div>
 </div>
-<div class="section-head"><div class="kicker" data-en="The project" data-fr="Le projet">Le projet</div><h2 data-en="Each testimony takes two distinct forms" data-fr="Chaque témoignage donne lieu à 2 supports distincts">Chaque témoignage donne lieu à 2 supports distincts</h2></div>
-<p class="project-support-intro" data-en="MIZRAHIM is a multifaceted project. Each testimony takes two distinct forms." data-fr="MIZRAHIM est un projet multiple. Chaque témoignage donne lieu à 2 supports distincts.">MIZRAHIM est un projet multiple. Chaque témoignage donne lieu à 2 supports distincts.</p>
+<div class="section-head"><h2 class="section-title" data-en="Two formats" data-fr="2 supports">2 supports</h2></div>
+<p class="project-support-intro" data-en="MIZRAHIM is a multifaceted project." data-fr="MIZRAHIM est un projet multiple.">MIZRAHIM est un projet multiple.</p>
 <div class="project-formats">
 <article class="project-format">
 <h3 data-en="A full-length interview" data-fr="Un entretien intégral">Un entretien intégral</h3>
@@ -279,8 +283,8 @@
 
 <section class="section" id="actualites">
 <div class="wrap">
-<div class="section-head"><h2 data-en="News" data-fr="Nos actualités">Nos actualités</h2></div>
-<div class="section-head"><h3 data-en="Our first interviews" data-fr="Nos premières interviews">Nos premières interviews</h3></div>
+<div class="section-head"><h2 class="section-title" data-en="News" data-fr="Nos actualités">Nos actualités</h2></div>
+<div class="section-head"><h3 class="section-subtitle" data-en="Our first interviews" data-fr="Nos premières interviews">Nos premières interviews</h3></div>
 <div class="witness-grid">
 <article class="witness-card"><figure class="witness-photo witness-photo-bottom"><img src="images/temoins/sylvain-ayoun.jpg" alt="Sylvain Ayoun, né à Tunis" loading="lazy"></figure><div class="witness-caption"><h3>Sylvain Ayoun</h3><p data-en="Born in Tunis" data-fr="Né à Tunis">Né à Tunis</p></div></article>
 <article class="witness-card"><figure class="witness-photo witness-photo-bottom"><img src="images/temoins/arlette-setton-interview.jpg" alt="Arlette Setton, née au Caire" loading="lazy"></figure><div class="witness-caption"><h3>Arlette Setton</h3><p data-en="Born in Cairo" data-fr="Née au Caire">Née au Caire</p></div></article>
@@ -292,9 +296,7 @@
 </section>
 <section class="section dark" id="temoins">
 <div class="wrap">
-<div class="section-head">
-<div class="kicker" data-en="CALL FOR TESTIMONIES" data-fr="APPEL À TÉMOIGNAGES">APPEL À TÉMOIGNAGES</div>
-</div>
+<div class="section-head"><h2 class="section-title" data-en="Call for testimonies" data-fr="Appel à témoins">Appel à témoins</h2></div>
 
 <div class="witness-form-wrap">
 <div class="witness-form-intro">
@@ -323,8 +325,7 @@
 <section class="section" id="auteurs">
 <div class="wrap">
 <div class="section-head">
-<div class="kicker" data-en="About us" data-fr="Qui sommes-nous">Qui sommes-nous</div>
-<h2 data-en="The authors" data-fr="Les auteurs">Les auteurs</h2>
+<h2 class="section-title" data-en="The authors" data-fr="Les auteurs">Les auteurs</h2>
 </div>
 <div class="grid-2">
 <article class="author">
@@ -359,7 +360,7 @@
 <section class="section alt" id="mediatheque">
 <div class="wrap">
 <div class="section-head">
-<h2 data-en="Media library" data-fr="Médiathèque">Médiathèque</h2>
+<h2 class="section-title" data-en="Media library" data-fr="Médiathèque">Médiathèque</h2>
 <h3 data-en="Books by Georges Bensoussan" data-fr="Ouvrages de Georges Bensoussan">Ouvrages de Georges Bensoussan</h3>
 <p class="lead" data-en="Three books by Georges Bensoussan to explore further the history of Jews in the East and in the Arab-Muslim world." data-fr="Trois ouvrages de Georges Bensoussan à découvrir pour prolonger la réflexion sur l’histoire des Juifs d’Orient et du monde arabo-musulman.">Trois ouvrages de Georges Bensoussan à découvrir pour prolonger la réflexion sur l’histoire des Juifs d’Orient et du monde arabo-musulman.</p>
 </div>
@@ -377,8 +378,7 @@
 <section class="section alt" id="contact">
 <div class="wrap">
 <div class="section-head">
-<div class="kicker" data-en="Contact" data-fr="Contact">Contact</div>
-<h2 data-en="Get in touch" data-fr="Entrer en contact">Entrer en contact</h2>
+<h2 class="section-title" data-en="Contact" data-fr="Contact">Contact</h2>
 <p class="lead" data-en="Follow us, get in touch:" data-fr="Suivez-nous, écrivez-nous :">Suivez-nous, écrivez-nous :</p>
 <p style="font-size:19px;margin-bottom:8px"><a class="contact-link" href="tel:+972557726082">+972 55 772 6082</a></p>
 <p style="font-size:19px"><a class="contact-link" href="mailto:mizrahim.info@gmail.com">mizrahim.info@gmail.com</a></p>
@@ -401,7 +401,7 @@
 </section>
 <section class="section alt" id="partenaires">
 <div class="wrap">
-<div class="section-head"><div class="kicker" data-en="Partners" data-fr="Partenaires">Partenaires</div><h2 data-en="Our partners" data-fr="Nos partenaires">Nos partenaires</h2></div>
+<div class="section-head"><h2 class="section-title" data-en="Partners" data-fr="Partenaires">Partenaires</h2></div>
 <div aria-label="Nos partenaires" class="partners-grid">
 <a aria-label="QUI-VIVE ASSOCIATION" class="partner-logo-card" href="https://www.helloasso.com/associations/qui-vive-association" rel="noopener noreferrer" target="_blank"><img alt="Logo Qui Vive" loading="lazy" src="logo-qui-vive.webp"/></a>
 <a aria-label="The Last Ones Foundation" class="partner-logo-card" href="https://thelastones.com/" rel="noopener noreferrer" target="_blank"><img alt="Logo The Last Ones Foundation" loading="lazy" src="logo-the-last-ones.jpeg"/></a>
