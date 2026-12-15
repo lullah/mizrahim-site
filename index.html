@@ -19,16 +19,13 @@
 <meta name="twitter:image" content="https://mizrahim.org/mizrahim-preview.jpg"/>
 <meta content="#8d1b36" name="theme-color"/>
 <title>MIZRAHIM — Le grand déracinement</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&display=swap" rel="stylesheet"/>
 <link rel="preload" as="image" href="images/hero-background.jpg" fetchpriority="high"/>
 <style>
     :root{
       --navy:#8d1b36; --navy2:#68152c; --sand:#f6eee5; --ochre:#8d1b36;
       --paper:#fbf6f0; --ink:#211e1b; --muted:#625a55; --white:#fff;
       --line:rgba(57,42,33,.13); --shadow:0 18px 55px rgba(57,42,33,.09);
-      --serif:Georgia,"Times New Roman",serif; --sans:Arial,Helvetica,sans-serif;
+      --serif:Georgia,"Times New Roman",serif; --sans:Georgia,"Times New Roman",serif;
     }
     *{box-sizing:border-box}
     html{scroll-behavior:smooth;scroll-padding-top:88px}
@@ -39,7 +36,7 @@
     .wrap{width:min(1160px,calc(100% - 44px));margin:auto}
     .topbar{position:sticky;top:0;z-index:20;background:rgba(251,246,240,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
     .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}
-    .brand{font-family:"IM Fell English SC",var(--serif);font-weight:400;font-size:26px;letter-spacing:.13em;text-decoration:none;color:var(--navy)}
+    .brand{font-family:var(--serif);font-weight:400;font-size:26px;letter-spacing:.13em;text-decoration:none;color:var(--navy)}
     .brand small{display:block;font:10px var(--sans);letter-spacing:.18em;color:var(--ochre);margin-top:-5px}
     .navlinks{display:flex;align-items:center;gap:20px}
     .navlinks a{text-decoration:none;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--navy);font-weight:700}
