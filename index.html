@@ -35,11 +35,11 @@
     img{max-width:100%;display:block}
     .wrap{width:min(1160px,calc(100% - 44px));margin:auto}
     .topbar{position:sticky;top:0;z-index:20;background:rgba(251,246,240,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}
-    .brand{font-family:var(--serif);font-weight:400;font-size:26px;letter-spacing:.13em;text-decoration:none;color:var(--navy)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:center;gap:clamp(12px,1.2vw,18px);flex-wrap:nowrap}
+    .brand{font-family:var(--serif);font-weight:400;font-size:26px;letter-spacing:.13em;text-align:center;text-decoration:none;color:var(--navy);flex:0 0 auto}
     .brand small{display:block;font:10px var(--sans);letter-spacing:.18em;color:var(--ochre);margin-top:-5px}
-    .navlinks{display:flex;align-items:center;gap:20px}
-    .navlinks a{text-decoration:none;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--navy);font-weight:700}
+    .navlinks{display:flex;align-items:center;gap:clamp(8px,1.1vw,14px);flex-wrap:nowrap}
+    .navlinks a{text-decoration:none;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--navy);font-weight:700;white-space:nowrap}
     .navlinks a:hover{color:var(--ochre)}
     .navtools{display:flex;gap:8px;align-items:center}
     .lang,.menu-btn{border:1px solid var(--line);background:transparent;color:var(--navy);padding:8px 11px;border-radius:3px;font-weight:bold;cursor:pointer}
@@ -248,13 +248,11 @@
 <a aria-label="MIZRAHIM, accueil" class="brand" href="#accueil">MIZRAHIM<small data-en="HISTORY · MEMORY · TRANSMISSION" data-fr="HISTOIRE · MÉMOIRE · TRANSMISSION">HISTOIRE · MÉMOIRE · TRANSMISSION</small></a>
 <nav aria-label="Navigation principale" class="navlinks" id="navlinks">
 <a data-en="The project" data-fr="Le projet" href="#projet">Le projet</a>
-<a data-en="Presentation film" data-fr="Le film" href="#video">Le film</a>
 <a data-en="News" data-fr="Nos actualités" href="#actualites">Nos actualités</a>
 <a data-en="Call for testimonies" data-fr="Appel à témoins" href="#temoins">Appel à témoins</a>
-<a data-en="About us" data-fr="Qui sommes-nous" href="#auteurs">Qui sommes-nous</a>
 <a data-en="Media library" data-fr="Médiathèque" href="#mediatheque">Médiathèque</a>
 <a data-en="Contact us" data-fr="Nous contacter" href="#contact">Nous contacter</a>
-<a data-en="Partners" data-fr="Partenaires" href="#partenaires">Partenaires</a>
+<a data-en="About us" data-fr="Qui sommes-nous" href="#auteurs">Qui sommes-nous</a>
 </nav>
 <div class="navtools">
 <button aria-label="Switch language" class="lang" id="langToggle" type="button">EN</button>
@@ -411,6 +409,11 @@
 </div>
 </article>
 </div>
+<div class="section-head" id="partenaires" style="margin-top:56px"><h3 class="section-subtitle" data-en="Our partners" data-fr="Nos partenaires">Nos partenaires</h3></div>
+<div aria-label="Nos partenaires" class="partners-grid">
+<a aria-label="QUI-VIVE ASSOCIATION" class="partner-logo-card" href="https://qui-vive.org" rel="noopener noreferrer" target="_blank"><img alt="Logo Qui Vive" loading="lazy" src="logo-qui-vive.webp"/></a>
+<a aria-label="The Last Ones Foundation" class="partner-logo-card" href="https://thelastones.com/" rel="noopener noreferrer" target="_blank"><img alt="Logo The Last Ones Foundation" loading="lazy" src="logo-the-last-ones.jpeg"/></a>
+</div>
 </div>
 </section>
 
@@ -481,15 +484,6 @@
           Groupe WhatsApp
         </a>
 </div>
-</div>
-</div>
-</section>
-<section class="section alt" id="partenaires">
-<div class="wrap">
-<div class="section-head"><h2 class="section-title" data-en="Partners" data-fr="Partenaires">Partenaires</h2></div>
-<div aria-label="Nos partenaires" class="partners-grid">
-<a aria-label="QUI-VIVE ASSOCIATION" class="partner-logo-card" href="https://qui-vive.org" rel="noopener noreferrer" target="_blank"><img alt="Logo Qui Vive" loading="lazy" src="logo-qui-vive.webp"/></a>
-<a aria-label="The Last Ones Foundation" class="partner-logo-card" href="https://thelastones.com/" rel="noopener noreferrer" target="_blank"><img alt="Logo The Last Ones Foundation" loading="lazy" src="logo-the-last-ones.jpeg"/></a>
 </div>
 </div>
 </section>
