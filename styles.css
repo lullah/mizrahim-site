@@ -185,6 +185,9 @@
     .witness-form-intro p{font-size:15px;line-height:1.7;color:#000;margin:0}
     .witness-form{width:100%;max-width:100%;color:var(--ink)}
     .form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 24px}
+    .form-person-block+.form-person-block{margin-top:32px;padding-top:26px;border-top:1px solid var(--line)}
+    .form-block-title{font:600 clamp(21px,2.4vw,27px)/1.2 var(--serif);color:#000;margin:0 0 16px}
+    .form-section-note{font-size:14px;line-height:1.55;color:#000;margin:-5px 0 18px}
     .witness-form .form-grid>label{display:flex;flex-direction:column;gap:8px;min-width:0;font-size:13px;font-weight:700;line-height:1.4;color:#000}
     .witness-form input:not([type=checkbox]),.witness-form select,.witness-form textarea{display:block;width:100%;min-width:0;max-width:100%;min-height:48px;padding:12px 14px;border:1px solid #cccccc;border-radius:2px;background:#ffffff;color:var(--ink);font:15px var(--sans);box-shadow:none;outline:none;transition:border-color .2s,box-shadow .2s}
     .witness-form textarea{min-height:116px;resize:vertical}
