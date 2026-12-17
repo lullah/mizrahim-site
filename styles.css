@@ -1,3 +1,4 @@
+@font-face{font-family:"IM Fell English SC";src:url("fonts/IMFellEnglishSC-Regular.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
 :root{
       --navy:#8d1b36; --navy2:#68152c; --sand:#f6eee5; --ochre:#8d1b36;
       --paper:#fbf6f0; --ink:#211e1b; --muted:#625a55; --white:#fff;
