@@ -185,7 +185,15 @@
     .witness-form-intro p{font-size:15px;line-height:1.7;color:#000;margin:0}
     .witness-form{width:100%;max-width:100%;color:var(--ink)}
     .form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 24px}
-    .form-person-block+.form-person-block{margin-top:32px;padding-top:26px;border-top:1px solid var(--line)}
+    .form-person-block{padding:clamp(20px,3vw,30px);border:1px solid var(--line);border-radius:4px}
+    .form-person-block--contact{background:#fbf6f0;border-left:4px solid #8d1b36}
+    .form-person-block--witness{margin-top:24px;background:#f3eef1;border-left:4px solid #68152c}
+    .form-block-title{font:600 clamp(21px,2.4vw,27px)/1.2 var(--serif);color:#000;margin:0 0 16px}
+    .form-section-note{font-size:14px;line-height:1.55;color:#000;margin:12px 0 18px}
+    .same-person-choice{display:flex;align-items:flex-start;gap:11px;width:fit-content;padding:12px 15px;border:1px solid rgba(104,21,44,.25);background:rgba(255,255,255,.7);font-size:14px;line-height:1.5;font-weight:600;color:#000;cursor:pointer}
+    .same-person-choice input{width:17px;height:17px;flex:0 0 17px;margin:2px 0 0;accent-color:#68152c}
+    .witness-identity-fields{display:contents}
+    .witness-identity-fields[hidden]{display:none}
     .form-block-title{font:600 clamp(21px,2.4vw,27px)/1.2 var(--serif);color:#000;margin:0 0 16px}
     .form-section-note{font-size:14px;line-height:1.55;color:#000;margin:-5px 0 18px}
     .witness-form .form-grid>label{display:flex;flex-direction:column;gap:8px;min-width:0;font-size:13px;font-weight:700;line-height:1.4;color:#000}
