@@ -266,3 +266,6 @@
   .footer-social{grid-template-columns:repeat(auto-fit,minmax(110px,1fr));justify-content:stretch;gap:12px 14px}
   .footer-social a{min-width:0;white-space:nowrap}
 }
+
+.witness-form-intro h3{max-width:22ch;margin-inline:auto;text-wrap:balance}
+.witness-form-intro p+p{margin-top:12px}
