@@ -3,7 +3,7 @@
       --navy:#8d1b36; --navy2:#68152c; --sand:#f6eee5; --ochre:#8d1b36;
       --paper:#fbf6f0; --ink:#211e1b; --muted:#625a55; --white:#fff;
       --line:rgba(57,42,33,.13); --shadow:0 18px 55px rgba(57,42,33,.09);
-      --serif:"IM Fell English SC",Georgia,"Times New Roman",serif; --sans:"IM Fell English SC",Georgia,"Times New Roman",serif;
+      --serif:Georgia,"Times New Roman",serif; --sans:Georgia,"Times New Roman",serif;
     }
     *{box-sizing:border-box}
     html{scroll-behavior:smooth;scroll-padding-top:88px}
