@@ -81,8 +81,6 @@ function toggleCountry(button,id){const panel=document.getElementById(id);const 
     const historyPrev = document.querySelector(".history-carousel-prev");
     const historyNext = document.querySelector(".history-carousel-next");
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    let pointerPaused = false;
-    let focusPaused = false;
     let autoplayTimer;
     let activeHistorySlide = 0;
     const updateHistoryCarousel = () => {
@@ -91,7 +89,7 @@ function toggleCountry(button,id){const panel=document.getElementById(id);const 
     };
     const scheduleAutoplay = () => {
       window.clearTimeout(autoplayTimer);
-      if (reducedMotion.matches || pointerPaused || focusPaused || document.hidden) return;
+      if (reducedMotion.matches || document.hidden) return;
       autoplayTimer = window.setTimeout(() => {
         goToHistorySlide((activeHistorySlide + 1) % historySlides.length);
       }, 7000);
@@ -122,15 +120,6 @@ function toggleCountry(button,id){const panel=document.getElementById(id);const 
       if (event.key === "ArrowRight") {
         event.preventDefault();
         goToHistorySlide(activeHistorySlide + 1);
-      }
-    });
-    historyRegion.addEventListener("mouseenter", () => { pointerPaused = true; scheduleAutoplay(); });
-    historyRegion.addEventListener("mouseleave", () => { pointerPaused = false; scheduleAutoplay(); });
-    historyRegion.addEventListener("focusin", () => { focusPaused = true; scheduleAutoplay(); });
-    historyRegion.addEventListener("focusout", event => {
-      if (!historyRegion.contains(event.relatedTarget)) {
-        focusPaused = false;
-        scheduleAutoplay();
       }
     });
     document.addEventListener("visibilitychange", scheduleAutoplay);
