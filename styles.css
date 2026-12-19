@@ -108,7 +108,7 @@
     .book h3{font-size:20px;line-height:1.2;color:#000;margin:16px 0 4px}.book p{font-size:13px;color:var(--muted);margin:8px 0 0}.book-meta{font-size:13px;color:var(--muted);line-height:1.6;margin-top:12px}
     .archive-exhibits{display:grid;grid-template-columns:1fr;gap:26px;margin-top:56px}
     .archive-exhibit{padding:clamp(18px,3vw,28px);background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
-    .archive-exhibit h4{font:600 clamp(22px,2.5vw,29px)/1.2 var(--serif);color:#000;margin:0 0 14px}
+    .archive-exhibit h4{font:600 clamp(22px,2.5vw,29px)/1.2 var(--serif);color:var(--navy);margin:0 0 14px}
     .archive-map-layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(340px,.8fr);gap:24px;align-items:start}
     .archive-map-figure{margin:0;max-width:760px}
     .archive-map-figure img{width:100%;height:auto;border:1px solid var(--line)}
