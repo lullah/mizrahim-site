@@ -300,6 +300,9 @@
 .presentation-video{max-width:900px;margin:0 auto 44px}
 .presentation-video .section-head{margin:0 0 18px}
 
+#actualites .presentation-video{max-width:1040px;margin:0 auto 52px;padding:clamp(18px,3vw,32px);background:#fff;border:1px solid rgba(57,42,33,.16);border-top:4px solid var(--navy);box-shadow:0 14px 36px rgba(57,42,33,.1)}
+#actualites .presentation-video .section-head{max-width:none;margin:0 0 22px;padding-bottom:16px;border-bottom:1px solid rgba(57,42,33,.16)}
+
 .presentation-video .section-title,.presentation-video .section-subtitle{font-family:var(--serif);color:var(--navy);letter-spacing:normal;text-transform:none;text-wrap:balance}
 .presentation-video .section-title{font-size:clamp(25px,3vw,34px);line-height:1.18;font-weight:600;margin:0 0 7px}
 .presentation-video .section-subtitle{font-size:clamp(22px,2.6vw,29px);line-height:1.2;font-weight:600;margin:0}
