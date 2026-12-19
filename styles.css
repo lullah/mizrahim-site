@@ -45,12 +45,12 @@
     #temoins .kicker{color:#000}
     #pays .country-detail{background:rgba(251,246,240,.96);color:var(--ink)}
     .section-head{max-width:760px;margin-bottom:38px}
-    .section-title{display:block;margin:0 0 18px;padding-left:16px;border-left:4px solid var(--ochre);font-family:var(--serif);font-size:clamp(36px,4.5vw,52px);font-weight:600;text-decoration:none}
+    .section-title{display:block;margin:0 0 18px;padding-left:0;border-left:0;font-family:var(--serif);font-size:clamp(36px,4.5vw,52px);font-weight:600;text-decoration:none}
     .section-subtitle{font-family:var(--serif);font-size:clamp(22px,2.6vw,30px);font-weight:600;color:#000;margin:0 0 16px}
     .conference-description{font:15px/1.6 var(--sans);color:var(--muted);margin:8px 0 0}
     .status-description{font:15px/1.65 var(--sans);color:var(--muted);margin:8px 0 0}
-    .section.dark .section-title{color:#fff;border-left-color:#c8a56d}
-    #temoins .section-title{color:#000;border-left-color:#000}
+    .section.dark .section-title{color:#fff}
+    #temoins .section-title{color:var(--navy)}
     .witness-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:0 0 52px}
     .witness-card{overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
     .witness-photo{aspect-ratio:16/9;background:#2b2522}
@@ -231,11 +231,11 @@
 
 /* Responsive refinements for headings, mobile navigation, and footer */
 .section-head{width:100%;max-width:760px;margin-bottom:clamp(24px,4vw,38px)}
-.section-title{font-size:clamp(29px,4.4vw,50px);line-height:1.12;color:var(--navy);border-left-color:var(--navy);padding-left:clamp(12px,2vw,16px);overflow-wrap:normal;word-break:normal;text-wrap:balance}
+.section-title{font-size:clamp(29px,4.4vw,50px);line-height:1.12;color:var(--navy);border:0;padding-left:0;overflow-wrap:normal;word-break:normal;text-wrap:balance}
 .section-subtitle{font-size:clamp(20px,2.5vw,29px);line-height:1.2;color:var(--navy);overflow-wrap:normal;word-break:normal;text-wrap:balance}
 .section-head h2,.section-head h3,.section-head .kicker{color:var(--navy);max-width:100%;overflow-wrap:normal;word-break:normal;text-wrap:balance}
 .section.dark .section-head h2,.section.dark .section-head h3,.section.dark .section-head .kicker,.section.dark .section-title,.section.dark .section-subtitle{color:#fff}
-#temoins .section-head h2,#temoins .section-head h3,#temoins .section-head .kicker,#temoins .section-title,#temoins .section-subtitle{color:var(--navy);border-left-color:var(--navy)}
+#temoins .section-head h2,#temoins .section-head h3,#temoins .section-head .kicker,#temoins .section-title,#temoins .section-subtitle{color:var(--navy)}
 .witness-form-intro h3{color:var(--navy)}
 @media(max-width:1050px){
   .navlinks{top:100%;left:0;right:0;gap:0;max-height:calc(100vh - 80px);max-height:calc(100dvh - 80px);overflow-y:auto;overscroll-behavior:contain;padding:8px clamp(22px,6vw,48px) 14px;background:var(--paper);box-shadow:0 12px 20px rgba(57,42,33,.08)}
@@ -273,3 +273,11 @@
 .grid-3>*,.grid-2>*,.stats>*,.country-grid>*,.books>*{min-width:0}
 
 @media(min-width:1051px){.nav{justify-content:space-between}.brand{text-align:left}}
+
+.project-copy .project-subsection{margin-top:clamp(34px,5vw,52px)}
+.project-copy .project-subsection .section-head{margin:0 0 18px}
+.project-deliverables{margin:18px 0 0;padding-left:1.35em;list-style:disc}
+.project-deliverables li{padding-left:.25em;margin:0 0 18px;font:17px/1.65 var(--serif);color:var(--ink)}
+.project-deliverables li::marker{color:var(--navy)}
+.presentation-video{max-width:900px;margin:0 auto 44px}
+.presentation-video .section-head{margin:24px 0 16px}

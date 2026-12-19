@@ -40,6 +40,9 @@ function toggleCountry(button,id){const panel=document.getElementById(id);const 
     document.querySelectorAll("[data-fr-aria-label][data-en-aria-label]").forEach(el => {
       el.setAttribute("aria-label", el.getAttribute("data-" + lang + "-aria-label"));
     });
+    document.querySelectorAll("[data-fr-title][data-en-title]").forEach(el => {
+      el.setAttribute("title", el.getAttribute("data-" + lang + "-title"));
+    });
     langToggle.textContent = lang === "fr" ? "EN" : "FR";
     langToggle.setAttribute("aria-label", lang === "fr" ? "Switch to English" : "Passer en français");
     setMenuOpen(navlinks.classList.contains("open"));
