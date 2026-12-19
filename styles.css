@@ -285,3 +285,11 @@
 .presentation-video .section-title,.presentation-video .section-subtitle{font-family:var(--serif);color:var(--navy);letter-spacing:normal;text-transform:none;text-wrap:balance}
 .presentation-video .section-title{font-size:clamp(25px,3vw,34px);line-height:1.18;font-weight:600;margin:0 0 7px}
 .presentation-video .section-subtitle{font-size:clamp(22px,2.6vw,29px);line-height:1.2;font-weight:600;margin:0}
+
+.footer-links{display:grid;grid-template-columns:minmax(0,1fr);justify-content:start;gap:16px}
+.footer-site-map h3{margin:0 0 8px;font:600 14px/1.4 var(--serif);color:#000}
+.footer-site-map-links,.footer-contact-links{display:flex;flex-wrap:wrap;gap:8px 18px}
+.footer-site-map-links a,.footer-contact-links a{font-size:13px;line-height:1.4;padding-bottom:3px;border-bottom:1px solid transparent}
+.footer-site-map-links a:hover,.footer-contact-links a:hover{border-bottom-color:var(--navy)}
+.footer-social{grid-column:auto;justify-content:start;margin-top:0}
+@media(max-width:560px){.footer-links{grid-template-columns:minmax(0,1fr);gap:16px}.footer-site-map-links,.footer-contact-links{gap:10px 16px}.footer-social{grid-template-columns:repeat(auto-fit,minmax(110px,1fr));justify-content:stretch}}
