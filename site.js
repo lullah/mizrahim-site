@@ -43,9 +43,12 @@ function toggleCountry(button,id){const panel=document.getElementById(id);const 
     document.querySelectorAll("[data-fr-title][data-en-title]").forEach(el => {
       el.setAttribute("title", el.getAttribute("data-" + lang + "-title"));
     });
+    document.querySelectorAll("meta[data-fr-content][data-en-content]").forEach(el => {
+      el.setAttribute("content", el.getAttribute("data-" + lang + "-content"));
+    });
     if (window.refreshHistoryCarouselControls) window.refreshHistoryCarouselControls();
     langToggle.textContent = lang === "fr" ? "EN" : "FR";
-    langToggle.setAttribute("aria-label", lang === "fr" ? "Switch to English" : "Passer en français");
+    langToggle.setAttribute("aria-label", lang === "fr" ? "Passer en anglais" : "Switch to French");
     setMenuOpen(navlinks.classList.contains("open"));
   }
   setLanguage(currentLang);
