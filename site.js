@@ -46,7 +46,6 @@ function toggleCountry(button,id){const panel=document.getElementById(id);const 
     document.querySelectorAll("meta[data-fr-content][data-en-content]").forEach(el => {
       el.setAttribute("content", el.getAttribute("data-" + lang + "-content"));
     });
-    if (window.refreshHistoryCarouselControls) window.refreshHistoryCarouselControls();
     langToggle.textContent = lang === "fr" ? "EN" : "FR";
     langToggle.setAttribute("aria-label", lang === "fr" ? "Passer en anglais" : "Switch to French");
     setMenuOpen(navlinks.classList.contains("open"));
@@ -81,9 +80,7 @@ function toggleCountry(button,id){const panel=document.getElementById(id);const 
     const historyCount = document.querySelector(".history-carousel-count");
     const historyPrev = document.querySelector(".history-carousel-prev");
     const historyNext = document.querySelector(".history-carousel-next");
-    const historyToggle = document.querySelector(".history-carousel-toggle");
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    let userPaused = reducedMotion.matches;
     let pointerPaused = false;
     let focusPaused = false;
     let autoplayTimer;
@@ -92,22 +89,12 @@ function toggleCountry(button,id){const panel=document.getElementById(id);const 
       activeHistorySlide = Math.max(0, Math.min(historySlides.length - 1, Math.round(historyCarousel.scrollLeft / historyCarousel.clientWidth)));
       historyCount.textContent = `${activeHistorySlide + 1} / ${historySlides.length}`;
     };
-    const refreshPauseButton = () => {
-      const paused = userPaused;
-      const language = currentLang === "fr" ? "fr" : "en";
-      historyToggle.textContent = paused ? (language === "fr" ? "Reprendre" : "Resume") : "Pause";
-      historyToggle.setAttribute("aria-label", paused
-        ? (language === "fr" ? "Reprendre le défilement automatique" : "Resume automatic slideshow")
-        : (language === "fr" ? "Mettre en pause le défilement automatique" : "Pause automatic slideshow"));
-      historyToggle.setAttribute("aria-pressed", String(paused));
-    };
-    window.refreshHistoryCarouselControls = refreshPauseButton;
     const scheduleAutoplay = () => {
       window.clearTimeout(autoplayTimer);
-      if (userPaused || pointerPaused || focusPaused || document.hidden) return;
+      if (reducedMotion.matches || pointerPaused || focusPaused || document.hidden) return;
       autoplayTimer = window.setTimeout(() => {
         goToHistorySlide((activeHistorySlide + 1) % historySlides.length);
-      }, 8000);
+      }, 7000);
     };
     const goToHistorySlide = index => {
       const nextIndex = (index + historySlides.length) % historySlides.length;
@@ -121,15 +108,6 @@ function toggleCountry(button,id){const panel=document.getElementById(id);const 
     };
     historyPrev.addEventListener("click", () => goToHistorySlide(activeHistorySlide - 1));
     historyNext.addEventListener("click", () => goToHistorySlide(activeHistorySlide + 1));
-    historyToggle.addEventListener("click", () => {
-      userPaused = !userPaused;
-      if (!userPaused) {
-        pointerPaused = false;
-        focusPaused = false;
-      }
-      refreshPauseButton();
-      scheduleAutoplay();
-    });
     historyCarousel.addEventListener("scroll", () => {
       window.requestAnimationFrame(() => {
         updateHistoryCarousel();
@@ -160,7 +138,6 @@ function toggleCountry(button,id){const panel=document.getElementById(id);const 
       updateHistoryCarousel();
       scheduleAutoplay();
     });
-    refreshPauseButton();
     updateHistoryCarousel();
     scheduleAutoplay();
   }
