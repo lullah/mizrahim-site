@@ -70,4 +70,38 @@ function toggleCountry(button,id){const panel=document.getElementById(id);const 
     samePerson.addEventListener("change", syncIdentity);
     links.forEach(([source]) => document.querySelector(`[name="${source}"]`).addEventListener("input", syncIdentity));
   }
-  document.getElementById("year").textContent = new Date().getFullYear();
+  const historyCarousel = document.querySelector(".history-carousel-viewport");
+  if (historyCarousel) {
+    const historySlides = [...historyCarousel.querySelectorAll(".history-carousel-slide")];
+    const historyCount = document.querySelector(".history-carousel-count");
+    const historyPrev = document.querySelector(".history-carousel-prev");
+    const historyNext = document.querySelector(".history-carousel-next");
+    let activeHistorySlide = 0;
+    const updateHistoryCarousel = () => {
+      activeHistorySlide = Math.max(0, Math.min(historySlides.length - 1, Math.round(historyCarousel.scrollLeft / historyCarousel.clientWidth)));
+      historyCount.textContent = `${activeHistorySlide + 1} / ${historySlides.length}`;
+      historyPrev.disabled = activeHistorySlide === 0;
+      historyNext.disabled = activeHistorySlide === historySlides.length - 1;
+    };
+    const goToHistorySlide = index => historyCarousel.scrollTo({
+      left: index * historyCarousel.clientWidth,
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"
+    });
+    historyPrev.addEventListener("click", () => goToHistorySlide(activeHistorySlide - 1));
+    historyNext.addEventListener("click", () => goToHistorySlide(activeHistorySlide + 1));
+    historyCarousel.addEventListener("scroll", () => window.requestAnimationFrame(updateHistoryCarousel), {passive: true});
+    historyCarousel.addEventListener("keydown", event => {
+      if (event.key === "ArrowLeft") {
+        event.preventDefault();
+        goToHistorySlide(activeHistorySlide - 1);
+      }
+      if (event.key === "ArrowRight") {
+        event.preventDefault();
+        goToHistorySlide(activeHistorySlide + 1);
+      }
+    });
+    window.addEventListener("resize", updateHistoryCarousel);
+    updateHistoryCarousel();
+  }
+  const year = document.getElementById("year");
+  if (year) year.textContent = new Date().getFullYear();
