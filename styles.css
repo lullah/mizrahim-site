@@ -183,7 +183,7 @@
 
     /* Formulaire de mise en relation — mise en page sobre et responsive */
     .witness-form-wrap{max-width:900px;margin:42px auto 0;padding:clamp(24px,4vw,48px);background:#fff;border:1px solid rgba(57,42,33,.09);border-top:4px solid var(--ochre);box-shadow:0 18px 48px rgba(0,0,0,.08)}
-    .witness-form-intro{max-width:680px;margin:0 auto 30px;text-align:center}
+    .witness-form-intro{max-width:680px;margin:0 0 30px;text-align:left}
     .witness-form-intro h3{font:600 clamp(27px,3vw,36px)/1.2 var(--serif);color:#000;margin:0 0 12px}
     .witness-form-intro p{font-size:15px;line-height:1.7;color:#000;margin:0;text-wrap:pretty}
     .witness-form{width:100%;max-width:100%;color:var(--ink)}
@@ -196,7 +196,7 @@
     .same-person-choice input{width:17px;height:17px;flex:0 0 17px;margin:2px 0 0;accent-color:#68152c}
     .witness-identity-fields{display:contents}
     .witness-identity-fields[hidden]{display:none}
-    .form-section-note{font-size:14px;line-height:1.55;color:#000;margin:-5px 0 18px}
+    .form-section-note{font-size:14px;line-height:1.55;color:#000;margin:16px 0 18px}
     .witness-form .form-grid>label{display:flex;flex-direction:column;gap:8px;min-width:0;font-size:13px;font-weight:700;line-height:1.4;color:#000}
     .witness-form input:not([type=checkbox]),.witness-form select,.witness-form textarea{display:block;width:100%;min-width:0;max-width:100%;min-height:48px;padding:12px 14px;border:1px solid #cccccc;border-radius:2px;background:#ffffff;color:var(--ink);font:15px var(--sans);box-shadow:none;outline:none;transition:border-color .2s,box-shadow .2s}
     .witness-form textarea{min-height:116px;resize:vertical}
@@ -271,7 +271,7 @@
   .footer-social a{min-width:0;white-space:nowrap}
 }
 
-.witness-form-intro h3{max-width:22ch;margin-inline:auto;text-wrap:balance}
+.witness-form-intro h3{max-width:22ch;margin-inline:0;text-wrap:balance}
 .witness-form-intro p+p{margin-top:12px}
 
 .grid-3>*,.grid-2>*,.stats>*,.country-grid>*,.books>*{min-width:0}
