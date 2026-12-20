@@ -298,7 +298,7 @@
 .project-deliverables{margin:18px 0 0;padding-left:1.35em;list-style:disc}
 .project-deliverables li{padding-left:.25em;margin:0 0 18px;font:17px/1.65 var(--serif);color:var(--ink)}
 .project-deliverables li::marker{color:var(--navy)}
-.presentation-video{max-width:900px;margin:0 auto 44px}
+.presentation-video{max-width:900px;margin:0 0 44px}
 .presentation-video .section-head{margin:0 0 18px}
 
 .presentation-video .section-title,.presentation-video .section-subtitle{font-family:var(--serif);color:var(--navy);letter-spacing:normal;text-transform:none;text-wrap:balance}
