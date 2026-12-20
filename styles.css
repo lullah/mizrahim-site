@@ -20,7 +20,6 @@
     .navlinks{display:flex;align-items:center;gap:clamp(8px,1.1vw,14px);flex-wrap:nowrap}
     .navlinks a{text-decoration:none;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--navy2);font-weight:700;white-space:nowrap;padding:8px 10px;border:1px solid rgba(141,27,54,.32);border-radius:3px;transition:background .2s,border-color .2s,color .2s}
     .navlinks a:hover{color:var(--navy);border-color:var(--navy);background:rgba(141,27,54,.06)}
-    .navlinks a:last-child{border-color:var(--navy);color:var(--navy)}
     .navlinks a[href="temoins.html"]{border-color:#9b111e;color:#9b111e}
     .navlinks a[href="temoins.html"]:hover{background:rgba(155,17,30,.06)}
     .navtools{display:flex;gap:8px;align-items:center}
@@ -113,8 +112,9 @@
     .archive-exhibits{display:grid;grid-template-columns:1fr;gap:26px;margin-top:56px}
     .archive-exhibit{padding:clamp(18px,3vw,28px);background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
     .archive-exhibit h4{font:600 clamp(22px,2.5vw,29px)/1.2 var(--serif);color:var(--navy);margin:0 0 14px}
-    .archive-map-layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(340px,.8fr);gap:24px;align-items:start}
-    .archive-map-figure{margin:0;max-width:760px}
+    .archive-map-layout{display:grid;grid-template-columns:1fr;gap:24px;align-items:start}
+    .archive-map-figure{margin:0 auto;max-width:760px}
+    .archive-map-layout>div{max-width:760px;margin:0 auto}
     .archive-map-figure img{width:100%;height:auto;border:1px solid var(--line)}
     .archive-key-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}
     .archive-key-stats div{padding:12px;background:var(--paper)}
@@ -162,8 +162,6 @@
       .books{grid-template-columns:repeat(2,minmax(0,1fr))}
       .partners-grid{grid-template-columns:1fr}
       .witness-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-      .archive-map-layout{grid-template-columns:1fr}
-      .archive-map-figure{margin:0 auto}
     }
     @media (max-width:560px){
       .wrap{width:min(100% - 30px,1160px)}
