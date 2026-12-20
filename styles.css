@@ -298,6 +298,10 @@
 
 .project-copy .project-subsection{margin-top:clamp(34px,5vw,52px)}
 .project-copy .project-subsection .section-head{margin:0 0 18px}
+#projet{padding-top:32px}
+#projet > .wrap > .section-head{margin-bottom:18px}
+#projet > .wrap > p{margin:0 0 12px}
+@media(max-width:560px){#projet{padding-top:24px}}
 .project-deliverables{margin:18px 0 0;padding-left:1.35em;list-style:disc}
 .project-deliverables li{padding-left:.25em;margin:0 0 18px;font:17px/1.65 var(--serif);color:var(--ink)}
 .project-deliverables li::marker{color:var(--navy)}
