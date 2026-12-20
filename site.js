@@ -60,19 +60,6 @@ function toggleCountry(button,id){const panel=document.getElementById(id);const 
       menuToggle.focus();
     }
   });
-  const samePerson = document.getElementById("samePerson");
-  if (samePerson) {
-    const identityFields = document.getElementById("witnessIdentityFields");
-    const links = [["nom_contact", "nom_temoin"], ["prenom_contact", "prenom_temoin"], ["age_contact", "age_temoin"], ["residence_contact", "residence_actuelle"]];
-    const syncIdentity = () => {
-      identityFields.hidden = samePerson.checked;
-      if (samePerson.checked) links.forEach(([source, target]) => {
-        document.querySelector(`[name="${target}"]`).value = document.querySelector(`[name="${source}"]`).value;
-      });
-    };
-    samePerson.addEventListener("change", syncIdentity);
-    links.forEach(([source]) => document.querySelector(`[name="${source}"]`).addEventListener("input", syncIdentity));
-  }
   const historyCarousel = document.querySelector(".history-carousel-viewport");
   if (historyCarousel) {
     const historyRegion = document.querySelector(".history-carousel");
