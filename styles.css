@@ -443,4 +443,18 @@
   .hero-slide-caption{position:static;order:1;margin:8px 15px 0;max-width:none;color:var(--ink);font-size:13px;text-align:left;text-shadow:none}
   .hero-inner{order:2;min-height:0;padding:22px 0 44px}
   .hero-inner>div{transform:none}
+/* En-tête : logo à gauche, menu sur la même ligne (ordinateur) */
+.brand{text-align:left}
+@media(min-width:1051px){
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:clamp(18px,2vw,32px);width:100%;min-height:84px;padding:10px clamp(24px,2.8vw,48px)}
+  .brand{flex:0 0 auto}
+  .navlinks{display:flex;align-items:center;width:auto;margin-left:auto;column-gap:clamp(16px,1.7vw,30px)}
+  .navlinks-group{gap:clamp(16px,1.7vw,30px)}
+  .navtools{flex:0 0 auto}
+  .hero-inner{width:100%;padding-inline:clamp(24px,2.8vw,48px)}
+  .hero-slide-caption{right:clamp(24px,2.8vw,48px)}
+}
+@media(max-width:1050px){
+  .nav{grid-template-columns:auto 1fr auto}
+  .brand{grid-column:1;justify-self:start}
 }
