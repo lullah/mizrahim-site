@@ -442,5 +442,6 @@
 /* Accueil, ordinateur : photos du diaporama affichées en entier, calées à droite */
 @media(min-width:1051px){
   .hero-slide img{position:absolute;top:0;right:0;width:auto;max-width:none;height:100%;object-fit:contain;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 35%);mask-image:linear-gradient(90deg,transparent 0,#000 35%)}
-  .hero-inner{min-height:clamp(520px,46vw,760px)}
+  .hero-inner{min-height:clamp(520px,40vw,680px)}
+  .hero-inner>div{transform:translateY(-16px)}
 }
