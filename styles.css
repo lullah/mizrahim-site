@@ -217,11 +217,16 @@
     #mediatheque .mediatheque-conference{padding-bottom:22px}
     #mediatheque .mediatheque-conference .section-head{max-width:none;margin-bottom:18px}
     #mediatheque .conference-description,
-    #mediatheque .media-books-heading .lead{font:18px/1.7 var(--serif);color:var(--ink);margin:8px 0 0;text-wrap:pretty}
+    #mediatheque .media-books-heading .lead{font:21px/1.55 var(--serif);color:var(--ink);margin:8px 0 0;text-wrap:pretty}
     #mediatheque .media-books-heading{max-width:none;margin-top:40px;margin-bottom:24px}
     #mediatheque .media-books-heading .section-subtitle{margin-bottom:10px}
     #mediatheque .books{align-items:stretch}
     #mediatheque .book{min-height:430px}
+    @media(max-width:560px){
+      #mediatheque .conference-description,
+      #mediatheque .media-books-heading .lead{font-size:18px;line-height:1.55}
+      #mediatheque .book{min-height:0}
+    }
     #mediatheque .archive-section-head{margin:40px 0 18px}
     #mediatheque .archive-exhibits{margin-top:0}
     @media(max-width:760px){.project-formats{grid-template-columns:1fr}.project-format{padding:23px}}
