@@ -21,7 +21,7 @@
 <title data-en="MIZRAHIM — The Great Uprooting" data-fr="MIZRAHIM — Le grand déracinement">MIZRAHIM — Le grand déracinement</title>
 <link rel="preload" as="image" href="photo-exil-net.jpg" fetchpriority="high"/>
 <link rel="preload" href="fonts/IMFellEnglishSC-Regular.ttf?v=3e2a146" as="font" type="font/ttf" crossorigin/>
-<link rel="stylesheet" href="styles.css?v=homepage-hero-copy-desktop-20261220"/>
+<link rel="stylesheet" href="styles.css?v=migration-map-expand-20261221"/>
 </head>
 <body>
 <header class="topbar">
@@ -67,7 +67,29 @@
 <article class="archive-exhibit">
 <h4 data-en="The collection" data-fr="La collection">La collection</h4>
 <div class="archive-map-layout">
-<figure class="archive-map-figure"><img alt="Carte des routes d’exil des Juifs des pays arabes vers Israël, l’Europe et les Amériques entre 1945 et 1975, avec les nombres d’émigrants par pays d’origine." data-en-alt="Map of Jewish migration routes from Arab countries to Israel, Europe and the Americas between 1945 and 1975, with figures by country of origin." data-fr-alt="Carte des routes d’exil des Juifs des pays arabes vers Israël, l’Europe et les Amériques entre 1945 et 1975, avec les nombres d’émigrants par pays d’origine." decoding="async" loading="lazy" src="images/mediatheque/carte-grande-migration.png"/></figure>
+<figure class="archive-map-figure migration-map" aria-label="Carte interactive des destinations de départ" data-fr-aria-label="Carte interactive des destinations de départ" data-en-aria-label="Interactive map of migration destinations">
+<div class="migration-map-visual">
+<img alt="Carte des routes d’exil des Juifs des pays arabes vers Israël, l’Europe et les Amériques entre 1945 et 1975, avec les nombres d’émigrants par pays d’origine." data-en-alt="Map of Jewish migration routes from Arab countries to Israel, Europe and the Americas between 1945 and 1975, with figures by country of origin." data-fr-alt="Carte des routes d’exil des Juifs des pays arabes vers Israël, l’Europe et les Amériques entre 1945 et 1975, avec les nombres d’émigrants par pays d’origine." decoding="async" loading="lazy" src="images/mediatheque/carte-grande-migration.png"/>
+<svg class="migration-map-routes" viewBox="0 0 1040 890" preserveAspectRatio="none" aria-hidden="true"></svg>
+</div>
+<figcaption class="migration-map-caption">
+<div class="migration-map-controls" role="group" aria-label="Choisir une destination" data-fr-aria-label="Choisir une destination" data-en-aria-label="Choose a destination">
+<button type="button" class="migration-map-button" data-destination="israel" data-fr="Israël" data-en="Israel" aria-pressed="true">Israël</button>
+<button type="button" class="migration-map-button" data-destination="europe" data-fr="Europe" data-en="Europe" aria-pressed="false">Europe</button>
+<button type="button" class="migration-map-button" data-destination="usa" data-fr="États-Unis" data-en="United States" aria-pressed="false">États-Unis</button>
+<button type="button" class="migration-map-expand" data-fr="Agrandir la carte" data-en="Expand map">Agrandir la carte</button>
+</div>
+<p class="migration-map-status" aria-live="polite" aria-atomic="true">Les départs vers Israël sont mis en évidence.</p>
+<p class="migration-map-note" data-fr="Itinéraires schématiques ; les chiffres indiquent les départs par pays d’origine." data-en="Schematic routes; figures show departures by country of origin.">Itinéraires schématiques ; les chiffres indiquent les départs par pays d’origine.</p>
+</figcaption>
+</figure>
+<dialog class="migration-map-dialog" aria-labelledby="migration-map-dialog-title">
+<div class="migration-map-dialog-header">
+<h3 id="migration-map-dialog-title" data-fr="Carte agrandie" data-en="Expanded map">Carte agrandie</h3>
+<button type="button" class="migration-map-close" data-fr="Fermer" data-en="Close">Fermer</button>
+</div>
+<div class="migration-map-dialog-content"></div>
+</dialog>
 <div>
 <div class="archive-key-stats"><div><strong data-en="2,000 years" data-fr="2 000 ans">2 000 ans</strong><span data-en="of Jewish presence, erased in 30 years" data-fr="de présence juive effacée en 30 ans">de présence juive effacée en 30 ans</span></div><div><strong>1948</strong><span data-en="the beginning of the exodus" data-fr="le début de l’Exode">le début de l’Exode</span></div><div><strong>920 000</strong><span data-en="Jews in Arab-Muslim countries in 1948" data-fr="Juifs dans les pays arabo-musulmans en 1948">Juifs dans les pays arabo-musulmans en 1948</span></div><div><strong>&lt; 5 000</strong><span data-en="today in those same countries" data-fr="aujourd’hui dans ces mêmes pays">aujourd’hui dans ces mêmes pays</span></div></div>
 </div>
@@ -159,6 +181,6 @@
 </div>
 </div>
 </footer>
-<script src="site.js?v=carousel-autoplay-fix-20261220" defer></script>
+<script src="site.js?v=migration-map-expand-20261221" defer></script>
 </body>
 </html>
