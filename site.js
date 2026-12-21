@@ -143,7 +143,6 @@ function toggleCountry(button,id){const panel=document.getElementById(id);const 
   if (heroSlideshow) {
     const heroSlides = [...heroSlideshow.querySelectorAll(".hero-slide")];
     const heroCaption = document.querySelector(".hero-slide-caption");
-    const heroCount = document.querySelector(".hero-carousel-current");
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
     let activeHeroSlide = 0;
     let autoplayTimer;
@@ -163,7 +162,6 @@ function toggleCountry(button,id){const panel=document.getElementById(id);const 
       heroCaption.dataset.fr = activeSlide.dataset.captionFr;
       heroCaption.dataset.en = activeSlide.dataset.captionEn;
       heroCaption.textContent = activeSlide.dataset["caption" + (currentLang === "en" ? "En" : "Fr")];
-      heroCount.textContent = String(activeHeroSlide + 1).padStart(2, "0");
       scheduleAutoplay();
     };
     document.addEventListener("visibilitychange", scheduleAutoplay);
