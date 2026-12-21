@@ -139,6 +139,52 @@ function toggleCountry(button,id){const panel=document.getElementById(id);const 
   setLanguage(currentLang);
   langToggle.addEventListener("click", () => setLanguage(currentLang === "fr" ? "en" : "fr"));
   document.querySelectorAll(".migration-map").forEach(bindMigrationMapButtons);
+  const heroSlideshow = document.querySelector(".hero-slideshow");
+  if (heroSlideshow) {
+    const heroSlides = [...heroSlideshow.querySelectorAll(".hero-slide")];
+    const heroCaption = document.querySelector(".hero-slide-caption");
+    const heroCount = document.querySelector(".hero-carousel-current");
+    const heroPrev = document.querySelector(".hero-carousel-prev");
+    const heroNext = document.querySelector(".hero-carousel-next");
+    const heroToggle = document.querySelector(".hero-carousel-toggle");
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let activeHeroSlide = 0;
+    let autoplayEnabled = !reducedMotion.matches;
+    let autoplayTimer;
+    const updateAutoplayControl = () => {
+      heroToggle.textContent = autoplayEnabled ? "Ⅱ" : "▶";
+      heroToggle.setAttribute("aria-pressed", String(!autoplayEnabled));
+    };
+    const scheduleAutoplay = () => {
+      window.clearTimeout(autoplayTimer);
+      if (!autoplayEnabled || document.hidden) return;
+      autoplayTimer = window.setTimeout(() => showHeroSlide(activeHeroSlide + 1), 7000);
+    };
+    const showHeroSlide = index => {
+      activeHeroSlide = (index + heroSlides.length) % heroSlides.length;
+      heroSlides.forEach((slide, slideIndex) => {
+        const active = slideIndex === activeHeroSlide;
+        slide.classList.toggle("is-active", active);
+        slide.setAttribute("aria-hidden", String(!active));
+      });
+      const activeSlide = heroSlides[activeHeroSlide];
+      heroCaption.dataset.fr = activeSlide.dataset.captionFr;
+      heroCaption.dataset.en = activeSlide.dataset.captionEn;
+      heroCaption.textContent = activeSlide.dataset["caption" + (currentLang === "en" ? "En" : "Fr")];
+      heroCount.textContent = String(activeHeroSlide + 1).padStart(2, "0");
+      scheduleAutoplay();
+    };
+    heroPrev.addEventListener("click", () => showHeroSlide(activeHeroSlide - 1));
+    heroNext.addEventListener("click", () => showHeroSlide(activeHeroSlide + 1));
+    heroToggle.addEventListener("click", () => {
+      autoplayEnabled = !autoplayEnabled;
+      updateAutoplayControl();
+      scheduleAutoplay();
+    });
+    document.addEventListener("visibilitychange", scheduleAutoplay);
+    updateAutoplayControl();
+    showHeroSlide(0);
+  }
   migrationMapExpandButton?.addEventListener("click", () => {
     const map = document.querySelector(".migration-map");
     if (!map || !migrationMapDialog || !migrationMapDialogContent) return;
