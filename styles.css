@@ -467,3 +467,9 @@
   .hero-inner{min-height:clamp(520px,40vw,680px)}
   .hero-inner>div{transform:translateY(-16px)}
 }
+
+/* Ordinateur : le texte sous la photo démarre sur le même axe que le logo (largeur inchangée) */
+@media(min-width:1051px){
+  main .wrap:not(.hero-inner),footer .wrap{margin-left:clamp(24px,2.8vw,48px);margin-right:auto}
+  #projet>.wrap.project-copy{margin-left:clamp(24px,2.8vw,48px)}
+}
