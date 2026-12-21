@@ -332,6 +332,24 @@
   .navlinks{grid-column:1/-1;grid-row:2;justify-content:space-between;width:100%}
 }
 
+@media(max-width:1050px){
+  .nav{display:grid;grid-template-columns:1fr auto 1fr;grid-template-rows:auto auto;gap:8px 10px;padding:8px 0 10px}
+  .brand{grid-column:2;grid-row:1;text-align:center}
+  .navtools{grid-column:3;grid-row:1;justify-self:end}
+  .menu-btn{display:none}
+  .navlinks{display:flex;grid-column:1/-1;grid-row:2;position:static;justify-content:space-between;width:100%;gap:4px;max-height:none;overflow:visible;padding:0;border:0;background:transparent;box-shadow:none}
+}
+
+@media(min-width:721px) and (max-width:1050px){
+  .navlinks{flex-direction:row;align-items:center}
+  .navlinks a{width:auto;min-height:0;margin:0;padding:6px 4px;font-size:10px;line-height:1.2;white-space:nowrap}
+}
+
+@media(max-width:720px){
+  .navlinks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:4px}
+  .navlinks a{width:100%;min-height:40px;margin:0;padding:7px 4px;font-size:11px;line-height:1.2;text-align:center;white-space:normal}
+}
+
 .history-carousel{margin:0 auto 34px}
 .history-carousel-viewport{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth;border:1px solid var(--line);background:var(--sand)}
 .history-carousel-viewport::-webkit-scrollbar{display:none}
