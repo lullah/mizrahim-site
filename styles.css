@@ -438,3 +438,14 @@
   .navlinks a[href="temoins.html"]{justify-content:center;width:100%;margin:14px 0;border:0;border-radius:3px;background:var(--navy);color:#fff;text-align:center}
   .navlinks a[href="temoins.html"]:hover{background:var(--navy2);color:#fff}
 }
+
+/* Accueil, iPhone : photos du diaporama affichées en entier, au-dessus du texte */
+@media(max-width:560px){
+  .hero{display:flex;flex-direction:column}
+  .hero:before,.hero:after{display:none}
+  .hero-slideshow{position:relative;inset:auto;order:0;width:100%;aspect-ratio:4/3;background:var(--sand)}
+  .hero-slide img{object-fit:contain}
+  .hero-slide-caption{position:static;order:1;margin:8px 15px 0;max-width:none;color:var(--ink);font-size:13px;text-align:left;text-shadow:none}
+  .hero-inner{order:2;min-height:0;padding:22px 0 44px}
+  .hero-inner>div{transform:none}
+}
