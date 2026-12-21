@@ -438,3 +438,17 @@
   .navlinks a[href="temoins.html"]{justify-content:center;width:100%;margin:14px 0;border:0;border-radius:3px;background:var(--navy);color:#fff;text-align:center}
   .navlinks a[href="temoins.html"]:hover{background:var(--navy2);color:#fff}
 }
+
+/* En-tête : logo à gauche, menu sur la même ligne (ordinateur) */
+.brand{text-align:left}
+@media(min-width:1051px){
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:clamp(18px,2vw,32px);min-height:84px;padding:10px 0}
+  .brand{flex:0 0 auto}
+  .navlinks{display:flex;align-items:center;width:auto;margin-left:auto;column-gap:clamp(16px,1.7vw,30px)}
+  .navlinks-group{gap:clamp(16px,1.7vw,30px)}
+  .navtools{flex:0 0 auto}
+}
+@media(max-width:1050px){
+  .nav{grid-template-columns:auto 1fr auto}
+  .brand{grid-column:1;justify-self:start}
+}
