@@ -442,7 +442,7 @@
 /* En-tête : logo à gauche, menu sur la même ligne (ordinateur) */
 .brand{text-align:left}
 @media(min-width:1051px){
-  .nav{display:flex;align-items:center;justify-content:space-between;gap:clamp(18px,2vw,32px);min-height:84px;padding:10px 0}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:clamp(18px,2vw,32px);width:100%;min-height:84px;padding:10px clamp(24px,2.8vw,48px)}
   .brand{flex:0 0 auto}
   .navlinks{display:flex;align-items:center;width:auto;margin-left:auto;column-gap:clamp(16px,1.7vw,30px)}
   .navlinks-group{gap:clamp(16px,1.7vw,30px)}
