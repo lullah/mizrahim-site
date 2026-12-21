@@ -325,7 +325,12 @@
 
 .grid-3>*,.grid-2>*,.stats>*,.country-grid>*,.books>*{min-width:0}
 
-@media(min-width:1051px){.nav{justify-content:space-between}.brand{text-align:left}}
+@media(min-width:1051px){
+  .nav{display:grid;grid-template-columns:1fr auto 1fr;grid-template-rows:auto auto;gap:8px 16px;padding:8px 0 10px}
+  .brand{grid-column:2;grid-row:1;text-align:center}
+  .navtools{grid-column:3;grid-row:1;justify-self:end}
+  .navlinks{grid-column:1/-1;grid-row:2;justify-content:space-between;width:100%}
+}
 
 .history-carousel{margin:0 auto 34px}
 .history-carousel-viewport{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth;border:1px solid var(--line);background:var(--sand)}
