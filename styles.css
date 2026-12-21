@@ -447,6 +447,8 @@
   .navlinks{display:flex;align-items:center;width:auto;margin-left:auto;column-gap:clamp(16px,1.7vw,30px)}
   .navlinks-group{gap:clamp(16px,1.7vw,30px)}
   .navtools{flex:0 0 auto}
+  .hero-inner{width:100%;padding-inline:clamp(24px,2.8vw,48px)}
+  .hero-slide-caption{right:clamp(24px,2.8vw,48px)}
 }
 @media(max-width:1050px){
   .nav{grid-template-columns:auto 1fr auto}
