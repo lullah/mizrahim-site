@@ -144,20 +144,12 @@ function toggleCountry(button,id){const panel=document.getElementById(id);const 
     const heroSlides = [...heroSlideshow.querySelectorAll(".hero-slide")];
     const heroCaption = document.querySelector(".hero-slide-caption");
     const heroCount = document.querySelector(".hero-carousel-current");
-    const heroPrev = document.querySelector(".hero-carousel-prev");
-    const heroNext = document.querySelector(".hero-carousel-next");
-    const heroToggle = document.querySelector(".hero-carousel-toggle");
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
     let activeHeroSlide = 0;
-    let autoplayEnabled = !reducedMotion.matches;
     let autoplayTimer;
-    const updateAutoplayControl = () => {
-      heroToggle.textContent = autoplayEnabled ? "Ⅱ" : "▶";
-      heroToggle.setAttribute("aria-pressed", String(!autoplayEnabled));
-    };
     const scheduleAutoplay = () => {
       window.clearTimeout(autoplayTimer);
-      if (!autoplayEnabled || document.hidden) return;
+      if (reducedMotion.matches || document.hidden) return;
       autoplayTimer = window.setTimeout(() => showHeroSlide(activeHeroSlide + 1), 7000);
     };
     const showHeroSlide = index => {
@@ -174,15 +166,7 @@ function toggleCountry(button,id){const panel=document.getElementById(id);const 
       heroCount.textContent = String(activeHeroSlide + 1).padStart(2, "0");
       scheduleAutoplay();
     };
-    heroPrev.addEventListener("click", () => showHeroSlide(activeHeroSlide - 1));
-    heroNext.addEventListener("click", () => showHeroSlide(activeHeroSlide + 1));
-    heroToggle.addEventListener("click", () => {
-      autoplayEnabled = !autoplayEnabled;
-      updateAutoplayControl();
-      scheduleAutoplay();
-    });
     document.addEventListener("visibilitychange", scheduleAutoplay);
-    updateAutoplayControl();
     showHeroSlide(0);
   }
   migrationMapExpandButton?.addEventListener("click", () => {
