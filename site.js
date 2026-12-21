@@ -4,6 +4,72 @@ function toggleCountry(button,id){const panel=document.getElementById(id);const 
   const langToggle = document.getElementById("langToggle");
   const menuToggle = document.getElementById("menuToggle");
   const navlinks = document.getElementById("navlinks");
+  const migrationSvg = document.querySelector(".migration-map-routes");
+  const migrationButtons = [...document.querySelectorAll(".migration-map-button")];
+  const migrationControls = document.querySelector(".migration-map-controls");
+  const migrationStatus = document.querySelector(".migration-map-status");
+  const migrationRoutes = {
+    israel: [
+      { start: [151, 462], control: [440, 402], end: [752, 487] },
+      { start: [382, 435], control: [560, 390], end: [752, 487] },
+      { start: [917, 769], control: [830, 630], end: [752, 487] },
+      { start: [889, 470], control: [820, 438], end: [752, 487] }
+    ],
+    europe: [
+      { start: [151, 462], control: [185, 308], end: [283, 184] },
+      { start: [283, 417], control: [295, 340], end: [318, 280] },
+      { start: [382, 435], control: [365, 345], end: [424, 305] },
+      { start: [753, 450], control: [610, 330], end: [424, 305] }
+    ],
+    usa: [
+      { start: [151, 462], control: [70, 355], end: [24, 264] },
+      { start: [283, 417], control: [115, 345], end: [24, 264] },
+      { start: [382, 435], control: [170, 335], end: [24, 264] }
+    ]
+  };
+  let activeMigrationDestination = "israel";
+  function updateMigrationMap(destination = activeMigrationDestination) {
+    if (!migrationSvg || !migrationStatus) return;
+    activeMigrationDestination = destination;
+    const language = document.documentElement.lang === "en" ? "en" : "fr";
+    migrationSvg.replaceChildren();
+    const routes = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    routes.classList.add("migration-route-layer");
+    routes.dataset.destination = destination;
+    const destinations = new Set();
+    migrationRoutes[destination].forEach(({ start, control, end }) => {
+      const pathData = `M ${start[0]} ${start[1]} Q ${control[0]} ${control[1]} ${end[0]} ${end[1]}`;
+      const outline = document.createElementNS("http://www.w3.org/2000/svg", "path");
+      outline.classList.add("migration-route-outline");
+      outline.setAttribute("d", pathData);
+      routes.append(outline);
+      const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+      path.classList.add("migration-route");
+      path.setAttribute("d", pathData);
+      routes.append(path);
+      destinations.add(`${end[0]},${end[1]}`);
+    });
+    destinations.forEach(point => {
+      const [x, y] = point.split(",");
+      const marker = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      marker.classList.add("migration-destination-marker");
+      marker.setAttribute("cx", x);
+      marker.setAttribute("cy", y);
+      marker.setAttribute("r", "8");
+      routes.append(marker);
+    });
+    migrationSvg.append(routes);
+    if (migrationControls) migrationControls.dataset.destination = destination;
+    migrationButtons.forEach(button => {
+      button.setAttribute("aria-pressed", String(button.dataset.destination === destination));
+    });
+    const statusText = destination === "israel"
+      ? { fr: "Les départs vers Israël sont mis en évidence.", en: "Departures to Israel are highlighted." }
+      : destination === "europe"
+        ? { fr: "Les départs vers l’Europe sont mis en évidence.", en: "Departures to Europe are highlighted." }
+        : { fr: "Les départs vers les États-Unis sont mis en évidence.", en: "Departures to the United States are highlighted." };
+    migrationStatus.textContent = statusText[language];
+  }
   let currentLang = localStorage.getItem("mizrahim-language") || "fr";
   function setMenuOpen(open){
     navlinks.classList.toggle("open",open);
@@ -46,12 +112,16 @@ function toggleCountry(button,id){const panel=document.getElementById(id);const 
     document.querySelectorAll("meta[data-fr-content][data-en-content]").forEach(el => {
       el.setAttribute("content", el.getAttribute("data-" + lang + "-content"));
     });
+    updateMigrationMap();
     langToggle.textContent = lang === "fr" ? "EN" : "FR";
     langToggle.setAttribute("aria-label", lang === "fr" ? "Passer en anglais" : "Switch to French");
     setMenuOpen(navlinks.classList.contains("open"));
   }
   setLanguage(currentLang);
   langToggle.addEventListener("click", () => setLanguage(currentLang === "fr" ? "en" : "fr"));
+  migrationButtons.forEach(button => {
+    button.addEventListener("click", () => updateMigrationMap(button.dataset.destination));
+  });
   menuToggle.addEventListener("click", () => setMenuOpen(!navlinks.classList.contains("open")));
   document.querySelectorAll("#navlinks a").forEach(a => a.addEventListener("click", () => setMenuOpen(false)));
   document.addEventListener("keydown", event => {
