@@ -467,3 +467,10 @@
   .hero-inner{min-height:clamp(520px,40vw,680px)}
   .hero-inner>div{transform:translateY(-16px)}
 }
+
+/* Ordinateur : le texte sous la photo va du logo jusqu'au bouton EN ; carte et photos gardent leur taille, centrées */
+@media(min-width:1051px){
+  main .wrap:not(.hero-inner),footer .wrap{width:auto;margin-left:clamp(24px,2.8vw,48px);margin-right:clamp(24px,2.8vw,48px)}
+  #projet>.wrap.project-copy{max-width:none;margin-left:clamp(24px,2.8vw,48px);margin-right:clamp(24px,2.8vw,48px)}
+  #projet .project-map,#projet .history-carousel{max-width:900px;margin-left:auto;margin-right:auto}
+}
