@@ -35,8 +35,6 @@
     .hero-inner{position:relative;z-index:2;min-height:520px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:50px;padding:52px 0}
     .hero-inner>div{transform:translateY(-56px)}
     .hero-slide-caption{position:absolute;z-index:3;right:max(22px,calc((100% - 1160px)/2));bottom:28px;max-width:36ch;margin:0;color:#fff;font:italic 16px/1.3 var(--serif);text-align:right;text-shadow:0 1px 5px rgba(0,0,0,.8)}
-    .hero-carousel-count{position:absolute;z-index:3;left:max(22px,calc((100% - 1160px)/2));bottom:18px;display:flex;align-items:center;gap:12px;margin:0;color:#fff;font:14px/1 var(--sans);font-variant-numeric:tabular-nums;text-shadow:0 1px 5px rgba(0,0,0,.9)}
-    .hero-carousel-divider{width:42px;height:1px;background:rgba(255,255,255,.75)}
     @media(prefers-reduced-motion:reduce){.hero-slide{transition:none}}
     .eyebrow{font-family:var(--serif);color:#000;font-size:clamp(14px,1.4vw,16px);letter-spacing:.2em;text-transform:uppercase;font-weight:bold}
     h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.12}
@@ -291,9 +289,6 @@
       .hero-sub,.hero-copy{max-width:100%;min-width:0;overflow-wrap:normal;word-break:normal}
       .hero-inner{min-height:500px;padding-bottom:82px}
       .hero-slide-caption{left:15px;right:15px;bottom:62px;max-width:none;font-size:13px;text-align:left}
-      .hero-carousel-count{left:15px;bottom:12px}
-      .hero-carousel-count{gap:8px;font-size:12px}
-      .hero-carousel-divider{width:28px}
     }
 
 /* Responsive refinements for headings, mobile navigation, and footer */
@@ -437,4 +432,45 @@
   .navlinks a:hover{background:rgba(141,27,54,.05);color:var(--navy)}
   .navlinks a[href="temoins.html"]{justify-content:center;width:100%;margin:14px 0;border:0;border-radius:3px;background:var(--navy);color:#fff;text-align:center}
   .navlinks a[href="temoins.html"]:hover{background:var(--navy2);color:#fff}
+}
+
+/* Accueil, iPhone : photos du diaporama affichées en entier, au-dessus du texte */
+@media(max-width:560px){
+  .hero{display:flex;flex-direction:column}
+  .hero:before,.hero:after{display:none}
+  .hero-slideshow{position:relative;inset:auto;order:0;width:100%;aspect-ratio:4/3;background:var(--sand)}
+  .hero-slide img{object-fit:contain}
+  .hero-slide-caption{position:static;order:1;margin:8px 15px 0;max-width:none;color:var(--ink);font-size:13px;text-align:left;text-shadow:none}
+  .hero-inner{order:2;min-height:0;padding:22px 0 44px}
+  .hero-inner>div{transform:none}
+}
+
+/* En-tête : logo à gauche, menu sur la même ligne (ordinateur) */
+.brand{text-align:left}
+@media(min-width:1051px){
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:clamp(18px,2vw,32px);width:100%;min-height:84px;padding:10px clamp(24px,2.8vw,48px)}
+  .brand{flex:0 0 auto}
+  .navlinks{display:flex;align-items:center;width:auto;margin-left:auto;column-gap:clamp(16px,1.7vw,30px)}
+  .navlinks-group{gap:clamp(16px,1.7vw,30px)}
+  .navtools{flex:0 0 auto}
+  .hero-inner{width:100%;padding-inline:clamp(24px,2.8vw,48px)}
+  .hero-slide-caption{right:clamp(24px,2.8vw,48px)}
+}
+@media(max-width:1050px){
+  .nav{grid-template-columns:auto 1fr auto}
+  .brand{grid-column:1;justify-self:start}
+}
+
+/* Accueil, ordinateur : photos du diaporama affichées en entier, calées à droite */
+@media(min-width:1051px){
+  .hero-slide img{position:absolute;top:0;right:0;width:auto;max-width:none;height:100%;object-fit:contain;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 35%);mask-image:linear-gradient(90deg,transparent 0,#000 35%)}
+  .hero-inner{min-height:clamp(520px,40vw,680px)}
+  .hero-inner>div{transform:translateY(-16px)}
+}
+
+/* Ordinateur : le texte sous la photo va du logo jusqu'au bouton EN ; carte et photos gardent leur taille, centrées */
+@media(min-width:1051px){
+  main .wrap:not(.hero-inner),footer .wrap{width:auto;margin-left:clamp(24px,2.8vw,48px);margin-right:clamp(24px,2.8vw,48px)}
+  #projet>.wrap.project-copy{max-width:none;margin-left:clamp(24px,2.8vw,48px);margin-right:clamp(24px,2.8vw,48px)}
+  #projet .project-map,#projet .history-carousel{max-width:900px;margin-left:auto;margin-right:auto}
 }
