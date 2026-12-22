@@ -30,12 +30,10 @@ function toggleCountry(button,id){const panel=document.getElementById(id);const 
   let activeMigrationDestination = "israel";
   function updateMigrationMap(destination = activeMigrationDestination) {
     activeMigrationDestination = destination;
-    const language = document.documentElement.lang === "en" ? "en" : "fr";
     document.querySelectorAll(".migration-map").forEach(map => {
       const svg = map.querySelector(".migration-map-routes");
       const controls = map.querySelector(".migration-map-controls");
-      const status = map.querySelector(".migration-map-status");
-      if (!svg || !status) return;
+      if (!svg) return;
       svg.replaceChildren();
       const routes = document.createElementNS("http://www.w3.org/2000/svg", "g");
       routes.classList.add("migration-route-layer");
@@ -67,12 +65,6 @@ function toggleCountry(button,id){const panel=document.getElementById(id);const 
       map.querySelectorAll(".migration-map-button").forEach(button => {
         button.setAttribute("aria-pressed", String(button.dataset.destination === destination));
       });
-      const statusText = destination === "israel"
-        ? { fr: "Les départs vers Israël sont mis en évidence.", en: "Departures to Israel are highlighted." }
-        : destination === "europe"
-          ? { fr: "Les départs vers l’Europe sont mis en évidence.", en: "Departures to Europe are highlighted." }
-          : { fr: "Les départs vers les États-Unis sont mis en évidence.", en: "Departures to the United States are highlighted." };
-      status.textContent = statusText[language];
     });
   }
   function bindMigrationMapButtons(map) {
